@@ -1,0 +1,4970 @@
+[
+  {
+    "symbol": "20MICRONS",
+    "token": 4331777,
+    "price": 100.0,
+    "name": "20 Microns Limited"
+  },
+  {
+    "symbol": "360ONE",
+    "token": 3343617,
+    "price": 100.0,
+    "name": "360 ONE WAM LIMITED"
+  },
+  {
+    "symbol": "63MOONS",
+    "token": 3038209,
+    "price": 100.0,
+    "name": "63 moons technologies limited"
+  },
+  {
+    "symbol": "AADHARHFC",
+    "token": 6074625,
+    "price": 100.0,
+    "name": "Aadhar Housing Finance Limited"
+  },
+  {
+    "symbol": "AARTIDRUGS",
+    "token": 1147137,
+    "price": 100.0,
+    "name": "Aarti Drugs Limited"
+  },
+  {
+    "symbol": "AARTIPHARM",
+    "token": 3550209,
+    "price": 100.0,
+    "name": "Aarti Pharmalabs Limited"
+  },
+  {
+    "symbol": "AAVAS",
+    "token": 1378561,
+    "price": 100.0,
+    "name": "Aavas Financiers Limited"
+  },
+  {
+    "symbol": "ABCAPITAL",
+    "token": 5533185,
+    "price": 100.0,
+    "name": "Aditya Birla Capital Limited"
+  },
+  {
+    "symbol": "ABDL",
+    "token": 6222849,
+    "price": 100.0,
+    "name": "Allied Blenders and Distillers Limited"
+  },
+  {
+    "symbol": "ABSLAMC",
+    "token": 1540609,
+    "price": 100.0,
+    "name": "Aditya Birla Sun Life AMC Limited"
+  },
+  {
+    "symbol": "ACCELYA",
+    "token": 1805569,
+    "price": 100.0,
+    "name": "Accelya Solutions India Limited"
+  },
+  {
+    "symbol": "ACE",
+    "token": 3478273,
+    "price": 100.0,
+    "name": "Action Construction Equipment Limited"
+  },
+  {
+    "symbol": "ACI",
+    "token": 3078145,
+    "price": 100.0,
+    "name": "Archean Chemical Industries Limited"
+  },
+  {
+    "symbol": "ACUTAAS",
+    "token": 1427969,
+    "price": 100.0,
+    "name": "Acutaas Chemicals Limited"
+  },
+  {
+    "symbol": "ADANIENSOL",
+    "token": 2615553,
+    "price": 100.0,
+    "name": "Adani Energy Solutions Limited"
+  },
+  {
+    "symbol": "ADANIENT",
+    "token": 6401,
+    "price": 100.0,
+    "name": "Adani Enterprises Limited"
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "token": 3861249,
+    "price": 100.0,
+    "name": "Adani Ports and Special Economic Zone Limited"
+  },
+  {
+    "symbol": "ADANIPOWER",
+    "token": 4451329,
+    "price": 100.0,
+    "name": "Adani Power Limited"
+  },
+  {
+    "symbol": "ADFFOODS",
+    "token": 5058817,
+    "price": 100.0,
+    "name": "ADF Foods Limited"
+  },
+  {
+    "symbol": "ADSL",
+    "token": 3792129,
+    "price": 100.0,
+    "name": "Allied Digital Services Limited"
+  },
+  {
+    "symbol": "ADVENZYMES",
+    "token": 4617985,
+    "price": 100.0,
+    "name": "Advanced Enzyme Technologies Limited"
+  },
+  {
+    "symbol": "AEROFLEX",
+    "token": 4676609,
+    "price": 100.0,
+    "name": "Aeroflex Industries Limited"
+  },
+  {
+    "symbol": "AETHER",
+    "token": 2511361,
+    "price": 100.0,
+    "name": "Aether Industries Limited"
+  },
+  {
+    "symbol": "AFCONS",
+    "token": 6650113,
+    "price": 100.0,
+    "name": "Afcons Infrastructure Limited"
+  },
+  {
+    "symbol": "AFFLE",
+    "token": 2903809,
+    "price": 100.0,
+    "name": "Affle 3i Limited"
+  },
+  {
+    "symbol": "AFFORDABLE",
+    "token": 6618881,
+    "price": 100.0,
+    "name": "Affordable Robotic & Automation Limited"
+  },
+  {
+    "symbol": "AFSL",
+    "token": 3401729,
+    "price": 100.0,
+    "name": "Abans Financial Services Limited"
+  },
+  {
+    "symbol": "AGIIL",
+    "token": 6257921,
+    "price": 100.0,
+    "name": "Agi Infra Limited"
+  },
+  {
+    "symbol": "AHLEAST",
+    "token": 4976129,
+    "price": 100.0,
+    "name": "Asian Hotels (East) Limited"
+  },
+  {
+    "symbol": "AHLUCONT",
+    "token": 4565249,
+    "price": 100.0,
+    "name": "Ahluwalia Contracts (India) Limited"
+  },
+  {
+    "symbol": "AJAXENGG",
+    "token": 7583745,
+    "price": 100.0,
+    "name": "Ajax Engineering Limited"
+  },
+  {
+    "symbol": "AJMERA",
+    "token": 4430593,
+    "price": 100.0,
+    "name": "Ajmera Realty & Infra India Limited"
+  },
+  {
+    "symbol": "AKSHARCHEM",
+    "token": 5165569,
+    "price": 100.0,
+    "name": "AksharChem India Limited"
+  },
+  {
+    "symbol": "AKUMS",
+    "token": 6327041,
+    "price": 100.0,
+    "name": "Akums Drugs and Pharmaceuticals Limited"
+  },
+  {
+    "symbol": "ALBERTDAVD",
+    "token": 4417537,
+    "price": 100.0,
+    "name": "Albert David Limited"
+  },
+  {
+    "symbol": "ALICON",
+    "token": 3495937,
+    "price": 100.0,
+    "name": "Alicon Castalloy Limited"
+  },
+  {
+    "symbol": "ALIVUS",
+    "token": 1347841,
+    "price": 100.0,
+    "name": "Alivus Life Sciences Limited"
+  },
+  {
+    "symbol": "ALKYLAMINE",
+    "token": 1148673,
+    "price": 100.0,
+    "name": "Alkyl Amines Chemicals Limited"
+  },
+  {
+    "symbol": "ALLDIGI",
+    "token": 3020289,
+    "price": 100.0,
+    "name": "Alldigi Tech Limited"
+  },
+  {
+    "symbol": "ALPHAGEO",
+    "token": 3736833,
+    "price": 100.0,
+    "name": "Alphageo (India) Limited"
+  },
+  {
+    "symbol": "AMBIKCO",
+    "token": 3899905,
+    "price": 100.0,
+    "name": "Ambika Cotton Mills Limited"
+  },
+  {
+    "symbol": "AMNPLST",
+    "token": 5085953,
+    "price": 100.0,
+    "name": "Amines & Plasticizers Limited"
+  },
+  {
+    "symbol": "AMRUTANJAN",
+    "token": 4492033,
+    "price": 100.0,
+    "name": "Amrutanjan Health Care Limited"
+  },
+  {
+    "symbol": "ANANDRATHI",
+    "token": 1829121,
+    "price": 100.0,
+    "name": "Anand Rathi Wealth Limited"
+  },
+  {
+    "symbol": "ANANTRAJ",
+    "token": 3486721,
+    "price": 100.0,
+    "name": "Anant Raj Limited"
+  },
+  {
+    "symbol": "ANUP",
+    "token": 2307585,
+    "price": 100.0,
+    "name": "The Anup Engineering Limited"
+  },
+  {
+    "symbol": "APEX",
+    "token": 5535489,
+    "price": 100.0,
+    "name": "Apex Frozen Foods Limited"
+  },
+  {
+    "symbol": "APLAPOLLO",
+    "token": 6599681,
+    "price": 100.0,
+    "name": "APL Apollo Tubes Limited"
+  },
+  {
+    "symbol": "APLLTD",
+    "token": 6483969,
+    "price": 100.0,
+    "name": "Alembic Pharmaceuticals Limited"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "token": 40193,
+    "price": 100.0,
+    "name": "Apollo Hospitals Enterprise Limited"
+  },
+  {
+    "symbol": "APOLLOPIPE",
+    "token": 3676417,
+    "price": 100.0,
+    "name": "Apollo Pipes Limited"
+  },
+  {
+    "symbol": "APOLSINHOT",
+    "token": 1613313,
+    "price": 100.0,
+    "name": "Apollo Sindoori Hotels Limited"
+  },
+  {
+    "symbol": "APTUS",
+    "token": 1391361,
+    "price": 100.0,
+    "name": "Aptus Value Housing Finance India Limited"
+  },
+  {
+    "symbol": "ARE&M",
+    "token": 25601,
+    "price": 100.0,
+    "name": "Amara Raja Energy & Mobility Limited"
+  },
+  {
+    "symbol": "ARIES",
+    "token": 3892225,
+    "price": 100.0,
+    "name": "Aries Agro Limited"
+  },
+  {
+    "symbol": "ARIHANTSUP",
+    "token": 5160705,
+    "price": 100.0,
+    "name": "Arihant Superstructures Limited"
+  },
+  {
+    "symbol": "ARKADE",
+    "token": 6501889,
+    "price": 100.0,
+    "name": "Arkade Developers Limited"
+  },
+  {
+    "symbol": "ARMANFIN",
+    "token": 4419329,
+    "price": 100.0,
+    "name": "Arman Financial Services Limited"
+  },
+  {
+    "symbol": "ARROWGREEN",
+    "token": 2370561,
+    "price": 100.0,
+    "name": "Arrow Greentech Limited"
+  },
+  {
+    "symbol": "ARTEMISMED",
+    "token": 4329729,
+    "price": 100.0,
+    "name": "Artemis Medicare Services Limited"
+  },
+  {
+    "symbol": "ARVINDFASN",
+    "token": 2332417,
+    "price": 100.0,
+    "name": "Arvind Fashions Limited"
+  },
+  {
+    "symbol": "ARVSMART",
+    "token": 2676993,
+    "price": 100.0,
+    "name": "Arvind SmartSpaces Limited"
+  },
+  {
+    "symbol": "ASAHIINDIA",
+    "token": 1376769,
+    "price": 100.0,
+    "name": "Asahi India Glass Limited"
+  },
+  {
+    "symbol": "ASAHISONG",
+    "token": 6422529,
+    "price": 100.0,
+    "name": "Asahi Songwon Colors Limited"
+  },
+  {
+    "symbol": "ASAL",
+    "token": 2722305,
+    "price": 100.0,
+    "name": "Automotive Stampings and Assemblies Limited"
+  },
+  {
+    "symbol": "ASALCBR",
+    "token": 4505089,
+    "price": 100.0,
+    "name": "Associated Alcohols & Breweries Ltd."
+  },
+  {
+    "symbol": "ASHIANA",
+    "token": 6247169,
+    "price": 100.0,
+    "name": "Ashiana Housing Limited"
+  },
+  {
+    "symbol": "ASHOKA",
+    "token": 5166593,
+    "price": 100.0,
+    "name": "Ashoka Buildcon Limited"
+  },
+  {
+    "symbol": "ASIANENE",
+    "token": 1799681,
+    "price": 100.0,
+    "name": "Asian Energy Services Limited"
+  },
+  {
+    "symbol": "ASIANHOTNR",
+    "token": 4716033,
+    "price": 100.0,
+    "name": "Asian Hotels (North) Limited"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "token": 60417,
+    "price": 100.0,
+    "name": "Asian Paints Limited"
+  },
+  {
+    "symbol": "ASKAUTOLTD",
+    "token": 5158913,
+    "price": 100.0,
+    "name": "ASK Automotive Limited"
+  },
+  {
+    "symbol": "ASPINWALL",
+    "token": 4421121,
+    "price": 100.0,
+    "name": "Aspinwall and Company Limited"
+  },
+  {
+    "symbol": "ASTEC",
+    "token": 4538369,
+    "price": 100.0,
+    "name": "Astec LifeSciences Limited"
+  },
+  {
+    "symbol": "ASTRAL",
+    "token": 3691009,
+    "price": 100.0,
+    "name": "Astral Limited"
+  },
+  {
+    "symbol": "ASTRAMICRO",
+    "token": 2974209,
+    "price": 100.0,
+    "name": "Astra Microwave Products Limited"
+  },
+  {
+    "symbol": "ATGL",
+    "token": 1552897,
+    "price": 100.0,
+    "name": "Adani Total Gas Limited"
+  },
+  {
+    "symbol": "ATULAUTO",
+    "token": 7685889,
+    "price": 100.0,
+    "name": "Atul Auto Limited"
+  },
+  {
+    "symbol": "AUBANK",
+    "token": 5436929,
+    "price": 100.0,
+    "name": "AU Small Finance Bank Limited"
+  },
+  {
+    "symbol": "AURIONPRO",
+    "token": 3077633,
+    "price": 100.0,
+    "name": "Aurionpro Solutions Limited"
+  },
+  {
+    "symbol": "AURUM",
+    "token": 2639361,
+    "price": 100.0,
+    "name": "Aurum PropTech Limited"
+  },
+  {
+    "symbol": "AVADHSUGAR",
+    "token": 5479937,
+    "price": 100.0,
+    "name": "Avadh Sugar & Energy Limited"
+  },
+  {
+    "symbol": "AVALON",
+    "token": 3854849,
+    "price": 100.0,
+    "name": "Avalon Technologies Limited"
+  },
+  {
+    "symbol": "AVANTEL",
+    "token": 6300161,
+    "price": 100.0,
+    "name": "Avantel Limited"
+  },
+  {
+    "symbol": "AVANTIFEED",
+    "token": 2031617,
+    "price": 100.0,
+    "name": "Avanti Feeds Limited"
+  },
+  {
+    "symbol": "AVG",
+    "token": 3990785,
+    "price": 100.0,
+    "name": "AVG Logistics Limited"
+  },
+  {
+    "symbol": "AVL",
+    "token": 6651905,
+    "price": 100.0,
+    "name": "Aditya Vision Limited"
+  },
+  {
+    "symbol": "AWFIS",
+    "token": 6109185,
+    "price": 100.0,
+    "name": "Awfis Space Solutions Limited"
+  },
+  {
+    "symbol": "AWL",
+    "token": 2076161,
+    "price": 100.0,
+    "name": "AWL Agri Business Limited"
+  },
+  {
+    "symbol": "AXISBANK",
+    "token": 1510401,
+    "price": 100.0,
+    "name": "Axis Bank Limited"
+  },
+  {
+    "symbol": "AZAD",
+    "token": 5351681,
+    "price": 100.0,
+    "name": "Azad Engineering Limited"
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "token": 4267265,
+    "price": 100.0,
+    "name": "Bajaj Auto Limited"
+  },
+  {
+    "symbol": "BAJAJCON",
+    "token": 4999937,
+    "price": 100.0,
+    "name": "Bajaj Consumer Care Limited"
+  },
+  {
+    "symbol": "BAJAJELEC",
+    "token": 3848705,
+    "price": 100.0,
+    "name": "Bajaj Electricals Limited"
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "token": 4268801,
+    "price": 100.0,
+    "name": "Bajaj Finserv Limited"
+  },
+  {
+    "symbol": "BAJAJHCARE",
+    "token": 1756929,
+    "price": 100.0,
+    "name": "Bajaj Healthcare Limited"
+  },
+  {
+    "symbol": "BAJAJINDEF",
+    "token": 7597569,
+    "price": 100.0,
+    "name": "Indef Manufacturing Limited"
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "token": 81153,
+    "price": 100.0,
+    "name": "Bajaj Finance Limited"
+  },
+  {
+    "symbol": "BALAMINES",
+    "token": 3712257,
+    "price": 100.0,
+    "name": "Balaji Amines Limited"
+  },
+  {
+    "symbol": "BANCOINDIA",
+    "token": 3553281,
+    "price": 100.0,
+    "name": "Banco Products (I) Limited"
+  },
+  {
+    "symbol": "BANKBARODA",
+    "token": 1195009,
+    "price": 100.0,
+    "name": "Bank of Baroda"
+  },
+  {
+    "symbol": "BANSALWIRE",
+    "token": 6242817,
+    "price": 100.0,
+    "name": "Bansal Wire Industries Limited"
+  },
+  {
+    "symbol": "BBTCL",
+    "token": 3111169,
+    "price": 100.0,
+    "name": "B&B Triplewall Containers Limited"
+  },
+  {
+    "symbol": "BCONCEPTS",
+    "token": 1991681,
+    "price": 100.0,
+    "name": "Brand Concepts Limited"
+  },
+  {
+    "symbol": "BEL",
+    "token": 98049,
+    "price": 100.0,
+    "name": "Bharat Electronics Limited"
+  },
+  {
+    "symbol": "BFINVEST",
+    "token": 5404929,
+    "price": 100.0,
+    "name": "BF Investment Limited"
+  },
+  {
+    "symbol": "BFUTILITIE",
+    "token": 3729153,
+    "price": 100.0,
+    "name": "BF Utilities Limited"
+  },
+  {
+    "symbol": "BHAGCHEM",
+    "token": 1577985,
+    "price": 100.0,
+    "name": "Bhagiradha Chemicals & Industries Limited"
+  },
+  {
+    "symbol": "BHAGERIA",
+    "token": 3430401,
+    "price": 100.0,
+    "name": "Bhageria Industries Limited"
+  },
+  {
+    "symbol": "BHARATSE",
+    "token": 7742465,
+    "price": 100.0,
+    "name": "Bharat Seats Limited"
+  },
+  {
+    "symbol": "BHARATWIRE",
+    "token": 4127489,
+    "price": 100.0,
+    "name": "Bharat Wire Ropes Limited"
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "token": 2714625,
+    "price": 100.0,
+    "name": "Bharti Airtel Limited"
+  },
+  {
+    "symbol": "BHARTIHEXA",
+    "token": 6013185,
+    "price": 100.0,
+    "name": "Bharti Hexacom Limited"
+  },
+  {
+    "symbol": "BIKAJI",
+    "token": 3063297,
+    "price": 100.0,
+    "name": "Bikaji Foods International Limited"
+  },
+  {
+    "symbol": "BIL",
+    "token": 2009089,
+    "price": 100.0,
+    "name": "Bhartiya International Limited"
+  },
+  {
+    "symbol": "BIOCON",
+    "token": 2911489,
+    "price": 100.0,
+    "name": "Biocon Limited"
+  },
+  {
+    "symbol": "BIRLAMONEY",
+    "token": 3901185,
+    "price": 100.0,
+    "name": "Aditya Birla Money Limited"
+  },
+  {
+    "symbol": "BLACKBUCK",
+    "token": 6948865,
+    "price": 100.0,
+    "name": "Zinka Logistics Solutions Limited"
+  },
+  {
+    "symbol": "BLAL",
+    "token": 3857153,
+    "price": 100.0,
+    "name": "BEML Land Assets Limited"
+  },
+  {
+    "symbol": "BLISSGVS",
+    "token": 4931841,
+    "price": 100.0,
+    "name": "Bliss GVS Pharma Limited"
+  },
+  {
+    "symbol": "BLS",
+    "token": 4423425,
+    "price": 100.0,
+    "name": "BLS International Services Limited"
+  },
+  {
+    "symbol": "BLUEJET",
+    "token": 5039617,
+    "price": 100.0,
+    "name": "Blue Jet Healthcare Limited"
+  },
+  {
+    "symbol": "BLUESTARCO",
+    "token": 2127617,
+    "price": 100.0,
+    "name": "Blue Star Limited"
+  },
+  {
+    "symbol": "BOROLTD",
+    "token": 4966657,
+    "price": 100.0,
+    "name": "Borosil Limited"
+  },
+  {
+    "symbol": "BRIGADE",
+    "token": 3887105,
+    "price": 100.0,
+    "name": "Brigade Enterprises Limited"
+  },
+  {
+    "symbol": "BSE",
+    "token": 5013761,
+    "price": 100.0,
+    "name": "BSE Limited"
+  },
+  {
+    "symbol": "BSOFT",
+    "token": 1790465,
+    "price": 100.0,
+    "name": "BIRLASOFT LIMITED"
+  },
+  {
+    "symbol": "CAMPUS",
+    "token": 2396673,
+    "price": 100.0,
+    "name": "Campus Activewear Limited"
+  },
+  {
+    "symbol": "CANTABIL",
+    "token": 5160961,
+    "price": 100.0,
+    "name": "Cantabil Retail India Limited"
+  },
+  {
+    "symbol": "CAPITALSFB",
+    "token": 5804801,
+    "price": 100.0,
+    "name": "Capital Small Finance Bank Limited"
+  },
+  {
+    "symbol": "CARERATING",
+    "token": 7452929,
+    "price": 100.0,
+    "name": "CARE Ratings Limited"
+  },
+  {
+    "symbol": "CARRARO",
+    "token": 7393025,
+    "price": 100.0,
+    "name": "Carraro India Limited"
+  },
+  {
+    "symbol": "CARTRADE",
+    "token": 1384193,
+    "price": 100.0,
+    "name": "Cartrade Tech Limited"
+  },
+  {
+    "symbol": "CCL",
+    "token": 2931713,
+    "price": 100.0,
+    "name": "CCL Products (India) Limited"
+  },
+  {
+    "symbol": "CDSL",
+    "token": 5420545,
+    "price": 100.0,
+    "name": "Central Depository Services (India) Limited"
+  },
+  {
+    "symbol": "CEIGALL",
+    "token": 6333953,
+    "price": 100.0,
+    "name": "Ceigall India Limited"
+  },
+  {
+    "symbol": "CELLO",
+    "token": 5067521,
+    "price": 100.0,
+    "name": "Cello World Limited"
+  },
+  {
+    "symbol": "CENTUM",
+    "token": 3835393,
+    "price": 100.0,
+    "name": "Centum Electronics Limited"
+  },
+  {
+    "symbol": "CENTURYPLY",
+    "token": 3406081,
+    "price": 100.0,
+    "name": "Century Plyboards (India) Limited"
+  },
+  {
+    "symbol": "CEWATER",
+    "token": 7363585,
+    "price": 100.0,
+    "name": "Concord Enviro Systems Limited"
+  },
+  {
+    "symbol": "CGCL",
+    "token": 5204225,
+    "price": 100.0,
+    "name": "Capri Global Capital Limited"
+  },
+  {
+    "symbol": "CHALET",
+    "token": 2187777,
+    "price": 100.0,
+    "name": "Chalet Hotels Limited"
+  },
+  {
+    "symbol": "CHEMPLASTS",
+    "token": 1394945,
+    "price": 100.0,
+    "name": "Chemplast Sanmar Limited"
+  },
+  {
+    "symbol": "CHEVIOT",
+    "token": 2529025,
+    "price": 100.0,
+    "name": "Cheviot Company Limited"
+  },
+  {
+    "symbol": "CHOICEIN",
+    "token": 2269697,
+    "price": 100.0,
+    "name": "Choice International Limited"
+  },
+  {
+    "symbol": "CHOLAHLDNG",
+    "token": 5565441,
+    "price": 100.0,
+    "name": "Cholamandalam Financial Holdings Limited"
+  },
+  {
+    "symbol": "CIEINDIA",
+    "token": 3823873,
+    "price": 100.0,
+    "name": "CIE Automotive India Limited"
+  },
+  {
+    "symbol": "CIGNITITEC",
+    "token": 1316353,
+    "price": 100.0,
+    "name": "Cigniti Technologies Limited"
+  },
+  {
+    "symbol": "CIPLA",
+    "token": 177665,
+    "price": 100.0,
+    "name": "Cipla Limited"
+  },
+  {
+    "symbol": "CLEAN",
+    "token": 1292545,
+    "price": 100.0,
+    "name": "Clean Science and Technology Limited"
+  },
+  {
+    "symbol": "CMSINFO",
+    "token": 1946369,
+    "price": 100.0,
+    "name": "CMS Info Systems Limited"
+  },
+  {
+    "symbol": "COALINDIA",
+    "token": 5215745,
+    "price": 100.0,
+    "name": "Coal India Limited"
+  },
+  {
+    "symbol": "COCHINSHIP",
+    "token": 5506049,
+    "price": 100.0,
+    "name": "Cochin Shipyard Limited"
+  },
+  {
+    "symbol": "COFORGE",
+    "token": 2955009,
+    "price": 100.0,
+    "name": "Coforge Limited"
+  },
+  {
+    "symbol": "COHANCE",
+    "token": 4593921,
+    "price": 100.0,
+    "name": "Cohance Lifesciences Limited"
+  },
+  {
+    "symbol": "COLPAL",
+    "token": 3876097,
+    "price": 100.0,
+    "name": "Colgate Palmolive (India) Limited"
+  },
+  {
+    "symbol": "CONCOR",
+    "token": 1215745,
+    "price": 100.0,
+    "name": "Container Corporation of India Limited"
+  },
+  {
+    "symbol": "CONCORDBIO",
+    "token": 4623361,
+    "price": 100.0,
+    "name": "Concord Biotech Limited"
+  },
+  {
+    "symbol": "CONTROLPR",
+    "token": 4474113,
+    "price": 100.0,
+    "name": "Control Print Limited"
+  },
+  {
+    "symbol": "CORDSCABLE",
+    "token": 3909377,
+    "price": 100.0,
+    "name": "Cords Cable Industries Limited"
+  },
+  {
+    "symbol": "CREATIVE",
+    "token": 2855681,
+    "price": 100.0,
+    "name": "Creative Newtech Limited"
+  },
+  {
+    "symbol": "CREDITACC",
+    "token": 1131777,
+    "price": 100.0,
+    "name": "CREDITACCESS GRAMEEN LIMITED"
+  },
+  {
+    "symbol": "CREST",
+    "token": 3558401,
+    "price": 100.0,
+    "name": "Crest Ventures Limited"
+  },
+  {
+    "symbol": "CROMPTON",
+    "token": 4376065,
+    "price": 100.0,
+    "name": "Crompton Greaves Consumer Electricals Limited"
+  },
+  {
+    "symbol": "CROWN",
+    "token": 2069249,
+    "price": 100.0,
+    "name": "Crown Lifters Limited"
+  },
+  {
+    "symbol": "CSBBANK",
+    "token": 3831297,
+    "price": 100.0,
+    "name": "CSB Bank Limited"
+  },
+  {
+    "symbol": "CSLFINANCE",
+    "token": 2649601,
+    "price": 100.0,
+    "name": "CSL Finance Limited"
+  },
+  {
+    "symbol": "CYBERTECH",
+    "token": 1549057,
+    "price": 100.0,
+    "name": "Cybertech Systems And Software Limited"
+  },
+  {
+    "symbol": "CYIENT",
+    "token": 1471489,
+    "price": 100.0,
+    "name": "Cyient Limited"
+  },
+  {
+    "symbol": "CYIENTDLM",
+    "token": 4399873,
+    "price": 100.0,
+    "name": "Cyient DLM Limited"
+  },
+  {
+    "symbol": "DATAMATICS",
+    "token": 2924289,
+    "price": 100.0,
+    "name": "Datamatics Global Services Limited"
+  },
+  {
+    "symbol": "DATAPATTNS",
+    "token": 1883649,
+    "price": 100.0,
+    "name": "Data Patterns (India) Limited"
+  },
+  {
+    "symbol": "DBCORP",
+    "token": 4577537,
+    "price": 100.0,
+    "name": "D.B.Corp Limited"
+  },
+  {
+    "symbol": "DBL",
+    "token": 4630017,
+    "price": 100.0,
+    "name": "Dilip Buildcon Limited"
+  },
+  {
+    "symbol": "DBREALTY",
+    "token": 4639745,
+    "price": 100.0,
+    "name": "Valor Estate Limited"
+  },
+  {
+    "symbol": "DCI",
+    "token": 2960897,
+    "price": 100.0,
+    "name": "Dc Infotech And Communication Limited"
+  },
+  {
+    "symbol": "DCMNVL",
+    "token": 2825985,
+    "price": 100.0,
+    "name": "DCM Nouvelle Limited"
+  },
+  {
+    "symbol": "DCMSRIND",
+    "token": 1875201,
+    "price": 100.0,
+    "name": "DCM Shriram Industries Limited"
+  },
+  {
+    "symbol": "DCXINDIA",
+    "token": 3045121,
+    "price": 100.0,
+    "name": "DCX Systems Limited"
+  },
+  {
+    "symbol": "DDEVPLSTIK",
+    "token": 7449089,
+    "price": 100.0,
+    "name": "Ddev Plastiks Industries Limited"
+  },
+  {
+    "symbol": "DECCANCE",
+    "token": 3798529,
+    "price": 100.0,
+    "name": "Deccan Cements Limited"
+  },
+  {
+    "symbol": "DEEDEV",
+    "token": 6183425,
+    "price": 100.0,
+    "name": "DEE Development Engineers Limited"
+  },
+  {
+    "symbol": "DEEPAKNTR",
+    "token": 5105409,
+    "price": 100.0,
+    "name": "Deepak Nitrite Limited"
+  },
+  {
+    "symbol": "DELHIVERY",
+    "token": 2457345,
+    "price": 100.0,
+    "name": "Delhivery Limited"
+  },
+  {
+    "symbol": "DENORA",
+    "token": 1095425,
+    "price": 100.0,
+    "name": "De Nora India Limited"
+  },
+  {
+    "symbol": "DENTA",
+    "token": 7489537,
+    "price": 100.0,
+    "name": "Denta Water and Infra Solutions Limited"
+  },
+  {
+    "symbol": "DEVYANI",
+    "token": 1375489,
+    "price": 100.0,
+    "name": "Devyani International Limited"
+  },
+  {
+    "symbol": "DHANUKA",
+    "token": 6248705,
+    "price": 100.0,
+    "name": "Dhanuka Agritech Limited"
+  },
+  {
+    "symbol": "DHUNINV",
+    "token": 5691649,
+    "price": 100.0,
+    "name": "Dhunseri Investments Limited"
+  },
+  {
+    "symbol": "DIAMINESQ",
+    "token": 4772865,
+    "price": 100.0,
+    "name": "Diamines & Chemicals Limited"
+  },
+  {
+    "symbol": "DIAMONDYD",
+    "token": 5591041,
+    "price": 100.0,
+    "name": "Prataap Snacks Limited"
+  },
+  {
+    "symbol": "DIFFNKG",
+    "token": 6572033,
+    "price": 100.0,
+    "name": "Diffusion Engineers Limited"
+  },
+  {
+    "symbol": "DIVGIITTS",
+    "token": 3706625,
+    "price": 100.0,
+    "name": "Divgi Torqtransfer Systems Limited"
+  },
+  {
+    "symbol": "DLF",
+    "token": 3771393,
+    "price": 100.0,
+    "name": "DLF Limited"
+  },
+  {
+    "symbol": "DLINKINDIA",
+    "token": 4569857,
+    "price": 100.0,
+    "name": "D-Link (India) Limited"
+  },
+  {
+    "symbol": "DMCC",
+    "token": 1785089,
+    "price": 100.0,
+    "name": "DMCC SPECIALITY CHEMICALS LIMITED"
+  },
+  {
+    "symbol": "DODLA",
+    "token": 1234433,
+    "price": 100.0,
+    "name": "Dodla Dairy Limited"
+  },
+  {
+    "symbol": "DOLLAR",
+    "token": 5263361,
+    "price": 100.0,
+    "name": "Dollar Industries Limited"
+  },
+  {
+    "symbol": "DOLPHIN",
+    "token": 4643585,
+    "price": 100.0,
+    "name": "Dolphin Offshore Enterprises (India) Limited"
+  },
+  {
+    "symbol": "DPWIRES",
+    "token": 4326401,
+    "price": 100.0,
+    "name": "D P Wires Limited"
+  },
+  {
+    "symbol": "DREDGECORP",
+    "token": 2885377,
+    "price": 100.0,
+    "name": "Dredging Corporation of India Limited"
+  },
+  {
+    "symbol": "DRREDDY",
+    "token": 225537,
+    "price": 100.0,
+    "name": "Dr. Reddy's Laboratories Limited"
+  },
+  {
+    "symbol": "DSSL",
+    "token": 6576641,
+    "price": 100.0,
+    "name": "Dynacons Systems & Solutions Limited"
+  },
+  {
+    "symbol": "DTIL",
+    "token": 1594113,
+    "price": 100.0,
+    "name": "Dhunseri Tea & Industries Limited"
+  },
+  {
+    "symbol": "DVL",
+    "token": 3894785,
+    "price": 100.0,
+    "name": "Dhunseri Ventures Limited"
+  },
+  {
+    "symbol": "DYCL",
+    "token": 2666753,
+    "price": 100.0,
+    "name": "Dynamic Cables Limited"
+  },
+  {
+    "symbol": "DYNPRO",
+    "token": 5456385,
+    "price": 100.0,
+    "name": "Dynemic Products Limited"
+  },
+  {
+    "symbol": "E2E",
+    "token": 2287873,
+    "price": 100.0,
+    "name": "E2E Networks Limited"
+  },
+  {
+    "symbol": "ECOSMOBLTY",
+    "token": 6415361,
+    "price": 100.0,
+    "name": "Ecos (India) Mobility & Hospitality Limited"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "token": 232961,
+    "price": 100.0,
+    "name": "Eicher Motors Limited"
+  },
+  {
+    "symbol": "EIEL",
+    "token": 6966529,
+    "price": 100.0,
+    "name": "Enviro Infra Engineers Limited"
+  },
+  {
+    "symbol": "EIHAHOTELS",
+    "token": 3942145,
+    "price": 100.0,
+    "name": "EIH Associated Hotels Limited"
+  },
+  {
+    "symbol": "EIMCOELECO",
+    "token": 1034241,
+    "price": 100.0,
+    "name": "Eimco Elecon (India) Limited"
+  },
+  {
+    "symbol": "ELDEHSG",
+    "token": 2291969,
+    "price": 100.0,
+    "name": "Eldeco Housing And Industries Limited"
+  },
+  {
+    "symbol": "ELECON",
+    "token": 3492609,
+    "price": 100.0,
+    "name": "Elecon Engineering Company Limited"
+  },
+  {
+    "symbol": "ELECTHERM",
+    "token": 1144065,
+    "price": 100.0,
+    "name": "Electrotherm (India) Limited"
+  },
+  {
+    "symbol": "EMAMILTD",
+    "token": 3460353,
+    "price": 100.0,
+    "name": "Emami Limited"
+  },
+  {
+    "symbol": "EMCURE",
+    "token": 6245889,
+    "price": 100.0,
+    "name": "Emcure Pharmaceuticals Limited"
+  },
+  {
+    "symbol": "EMKAY",
+    "token": 3435777,
+    "price": 100.0,
+    "name": "Emkay Global Financial Services Limited"
+  },
+  {
+    "symbol": "EMSLIMITED",
+    "token": 4759809,
+    "price": 100.0,
+    "name": "EMS Limited"
+  },
+  {
+    "symbol": "EMUDHRA",
+    "token": 2497537,
+    "price": 100.0,
+    "name": "eMudhra Limited"
+  },
+  {
+    "symbol": "ENDURANCE",
+    "token": 4818433,
+    "price": 100.0,
+    "name": "Endurance Technologies Limited"
+  },
+  {
+    "symbol": "ENGINERSIN",
+    "token": 1256193,
+    "price": 100.0,
+    "name": "Engineers India Limited"
+  },
+  {
+    "symbol": "ENIL",
+    "token": 3377153,
+    "price": 100.0,
+    "name": "Entertainment Network (India) Limited"
+  },
+  {
+    "symbol": "ENTERO",
+    "token": 5815553,
+    "price": 100.0,
+    "name": "Entero Healthcare Solutions Limited"
+  },
+  {
+    "symbol": "EPACK",
+    "token": 5750529,
+    "price": 100.0,
+    "name": "EPACK Durable Limited"
+  },
+  {
+    "symbol": "EPIGRAL",
+    "token": 1377793,
+    "price": 100.0,
+    "name": "Epigral Limited"
+  },
+  {
+    "symbol": "ERIS",
+    "token": 5415425,
+    "price": 100.0,
+    "name": "Eris Lifesciences Limited"
+  },
+  {
+    "symbol": "ETERNAL",
+    "token": 1304833,
+    "price": 100.0,
+    "name": "ETERNAL LIMITED"
+  },
+  {
+    "symbol": "ETHOSLTD",
+    "token": 2496001,
+    "price": 100.0,
+    "name": "Ethos Limited"
+  },
+  {
+    "symbol": "EUREKAFORB",
+    "token": 6441473,
+    "price": 100.0,
+    "name": "Eureka Forbes Limited"
+  },
+  {
+    "symbol": "EVEREADY",
+    "token": 3016193,
+    "price": 100.0,
+    "name": "Eveready Industries India Limited"
+  },
+  {
+    "symbol": "EXCELINDUS",
+    "token": 2936577,
+    "price": 100.0,
+    "name": "Excel Industries Limited"
+  },
+  {
+    "symbol": "EXPLEOSOL",
+    "token": 4476417,
+    "price": 100.0,
+    "name": "Expleo Solutions Limited"
+  },
+  {
+    "symbol": "FAZE3Q",
+    "token": 3072001,
+    "price": 100.0,
+    "name": "Faze Three Limited"
+  },
+  {
+    "symbol": "FCL",
+    "token": 1586689,
+    "price": 100.0,
+    "name": "Fineotex Chemical Limited"
+  },
+  {
+    "symbol": "FDC",
+    "token": 1253889,
+    "price": 100.0,
+    "name": "FDC Limited"
+  },
+  {
+    "symbol": "FIEMIND",
+    "token": 3509761,
+    "price": 100.0,
+    "name": "Fiem Industries Limited"
+  },
+  {
+    "symbol": "FINOPB",
+    "token": 1684225,
+    "price": 100.0,
+    "name": "Fino Payments Bank Limited"
+  },
+  {
+    "symbol": "FIRSTCRY",
+    "token": 6352385,
+    "price": 100.0,
+    "name": "Brainbees Solutions Limited"
+  },
+  {
+    "symbol": "FIVESTAR",
+    "token": 3080193,
+    "price": 100.0,
+    "name": "Five-Star Business Finance Limited"
+  },
+  {
+    "symbol": "FLAIR",
+    "token": 5215233,
+    "price": 100.0,
+    "name": "Flair Writing Industries Limited"
+  },
+  {
+    "symbol": "FORTIS",
+    "token": 3735553,
+    "price": 100.0,
+    "name": "Fortis Healthcare Limited"
+  },
+  {
+    "symbol": "FSL",
+    "token": 3661825,
+    "price": 100.0,
+    "name": "Firstsource Solutions Limited"
+  },
+  {
+    "symbol": "FUSION",
+    "token": 3054593,
+    "price": 100.0,
+    "name": "Fusion Finance Limited"
+  },
+  {
+    "symbol": "GAIL",
+    "token": 1207553,
+    "price": 100.0,
+    "name": "GAIL (India) Limited"
+  },
+  {
+    "symbol": "GALAPREC",
+    "token": 6434305,
+    "price": 100.0,
+    "name": "Gala Precision Engineering Limited"
+  },
+  {
+    "symbol": "GALLANTT",
+    "token": 3414273,
+    "price": 100.0,
+    "name": "Gallantt Ispat Limited"
+  },
+  {
+    "symbol": "GANDHITUBE",
+    "token": 3613697,
+    "price": 100.0,
+    "name": "Gandhi Special Tubes Limited"
+  },
+  {
+    "symbol": "GANECOS",
+    "token": 1777665,
+    "price": 100.0,
+    "name": "Ganesha Ecosphere Limited"
+  },
+  {
+    "symbol": "GANESHHOUC",
+    "token": 3670785,
+    "price": 100.0,
+    "name": "Ganesh Housing Corporation Limited"
+  },
+  {
+    "symbol": "GANGESSECU",
+    "token": 5478145,
+    "price": 100.0,
+    "name": "Ganges Securities Limited"
+  },
+  {
+    "symbol": "GARUDA",
+    "token": 6604801,
+    "price": 100.0,
+    "name": "Garuda Construction and Engineering Limited"
+  },
+  {
+    "symbol": "GEECEE",
+    "token": 3496449,
+    "price": 100.0,
+    "name": "GeeCee Ventures Limited"
+  },
+  {
+    "symbol": "GENESYS",
+    "token": 2791681,
+    "price": 100.0,
+    "name": "Genesys International Corporation Limited"
+  },
+  {
+    "symbol": "GENUSPOWER",
+    "token": 3047681,
+    "price": 100.0,
+    "name": "Genus Power Infrastructures Limited"
+  },
+  {
+    "symbol": "GESHIP",
+    "token": 3526657,
+    "price": 100.0,
+    "name": "The Great Eastern Shipping Company Limited"
+  },
+  {
+    "symbol": "GKWLIMITED",
+    "token": 4443393,
+    "price": 100.0,
+    "name": "GKW Limited"
+  },
+  {
+    "symbol": "GLENMARK",
+    "token": 1895937,
+    "price": 100.0,
+    "name": "Glenmark Pharmaceuticals Limited"
+  },
+  {
+    "symbol": "GLOBUSSPR",
+    "token": 4460545,
+    "price": 100.0,
+    "name": "Globus Spirits Limited"
+  },
+  {
+    "symbol": "GLOSTERLTD",
+    "token": 6039041,
+    "price": 100.0,
+    "name": "Gloster Limited"
+  },
+  {
+    "symbol": "GMDCLTD",
+    "token": 1332225,
+    "price": 100.0,
+    "name": "Gujarat Mineral Development Corporation Limited"
+  },
+  {
+    "symbol": "GMRP&UI",
+    "token": 2183425,
+    "price": 100.0,
+    "name": "GMR Power and Urban Infra Limited"
+  },
+  {
+    "symbol": "GNA",
+    "token": 4754177,
+    "price": 100.0,
+    "name": "GNA Axles Limited"
+  },
+  {
+    "symbol": "GOACARBON",
+    "token": 3759873,
+    "price": 100.0,
+    "name": "Goa Carbon Limited"
+  },
+  {
+    "symbol": "GOCLCORP",
+    "token": 1014529,
+    "price": 100.0,
+    "name": "GOCL Corporation Limited"
+  },
+  {
+    "symbol": "GOCOLORS",
+    "token": 1782785,
+    "price": 100.0,
+    "name": "Go Fashion (India) Limited"
+  },
+  {
+    "symbol": "GODIGIT",
+    "token": 6092545,
+    "price": 100.0,
+    "name": "Go Digit General Insurance Limited"
+  },
+  {
+    "symbol": "GODREJCP",
+    "token": 2585345,
+    "price": 100.0,
+    "name": "Godrej Consumer Products Limited"
+  },
+  {
+    "symbol": "GODREJIND",
+    "token": 2796801,
+    "price": 100.0,
+    "name": "Godrej Industries Limited"
+  },
+  {
+    "symbol": "GODREJPROP",
+    "token": 4576001,
+    "price": 100.0,
+    "name": "Godrej Properties Limited"
+  },
+  {
+    "symbol": "GOKEX",
+    "token": 3015169,
+    "price": 100.0,
+    "name": "Gokaldas Exports Limited"
+  },
+  {
+    "symbol": "GOKULAGRO",
+    "token": 3706881,
+    "price": 100.0,
+    "name": "Gokul Agro Resources Limited"
+  },
+  {
+    "symbol": "GOLDIAM",
+    "token": 3064577,
+    "price": 100.0,
+    "name": "Goldiam International Limited"
+  },
+  {
+    "symbol": "GOODLUCK",
+    "token": 1568001,
+    "price": 100.0,
+    "name": "Goodluck India Limited"
+  },
+  {
+    "symbol": "GOPAL",
+    "token": 5904897,
+    "price": 100.0,
+    "name": "Gopal Snacks Limited"
+  },
+  {
+    "symbol": "GPIL",
+    "token": 3432705,
+    "price": 100.0,
+    "name": "Godawari Power And Ispat limited"
+  },
+  {
+    "symbol": "GRANULES",
+    "token": 3039233,
+    "price": 100.0,
+    "name": "Granules India Limited"
+  },
+  {
+    "symbol": "GRASIM",
+    "token": 315393,
+    "price": 100.0,
+    "name": "Grasim Industries Limited"
+  },
+  {
+    "symbol": "GRAVITA",
+    "token": 5256705,
+    "price": 100.0,
+    "name": "Gravita India Limited"
+  },
+  {
+    "symbol": "GREENLAM",
+    "token": 1753089,
+    "price": 100.0,
+    "name": "Greenlam Industries Limited"
+  },
+  {
+    "symbol": "GREENPANEL",
+    "token": 3535361,
+    "price": 100.0,
+    "name": "Greenpanel Industries Limited"
+  },
+  {
+    "symbol": "GREENPLY",
+    "token": 1020673,
+    "price": 100.0,
+    "name": "Greenply Industries Limited"
+  },
+  {
+    "symbol": "GRINDWELL",
+    "token": 3471361,
+    "price": 100.0,
+    "name": "Grindwell Norton Limited"
+  },
+  {
+    "symbol": "GRINFRA",
+    "token": 1293825,
+    "price": 100.0,
+    "name": "G R Infraprojects Limited"
+  },
+  {
+    "symbol": "GRMOVER",
+    "token": 2782977,
+    "price": 100.0,
+    "name": "GRM Overseas Limited"
+  },
+  {
+    "symbol": "GRPLTD",
+    "token": 1675009,
+    "price": 100.0,
+    "name": "GRP Limited"
+  },
+  {
+    "symbol": "GRSE",
+    "token": 1401601,
+    "price": 100.0,
+    "name": "Garden Reach Shipbuilders & Engineers Limited"
+  },
+  {
+    "symbol": "GRWRHITECH",
+    "token": 2043393,
+    "price": 100.0,
+    "name": "Garware Hi-Tech Films Limited"
+  },
+  {
+    "symbol": "GSPL",
+    "token": 3378433,
+    "price": 100.0,
+    "name": "Gujarat State Petronet Limited"
+  },
+  {
+    "symbol": "GUFICBIO",
+    "token": 2971137,
+    "price": 100.0,
+    "name": "Gufic Biosciences Limited"
+  },
+  {
+    "symbol": "GUJGASLTD",
+    "token": 2713345,
+    "price": 100.0,
+    "name": "Gujarat Gas Limited"
+  },
+  {
+    "symbol": "GUJTHEM",
+    "token": 7611137,
+    "price": 100.0,
+    "name": "Gujarat Themis Biosyn Limited"
+  },
+  {
+    "symbol": "GULFOILLUB",
+    "token": 1124097,
+    "price": 100.0,
+    "name": "Gulf Oil Lubricants India Limited"
+  },
+  {
+    "symbol": "GULPOLY",
+    "token": 1609217,
+    "price": 100.0,
+    "name": "Gulshan Polyols Limited"
+  },
+  {
+    "symbol": "GVPIL",
+    "token": 2012673,
+    "price": 100.0,
+    "name": "GE Power India Limited"
+  },
+  {
+    "symbol": "GVT&D",
+    "token": 4296449,
+    "price": 100.0,
+    "name": "GE Vernova T&D India Limited"
+  },
+  {
+    "symbol": "HAPPYFORGE",
+    "token": 5338625,
+    "price": 100.0,
+    "name": "Happy Forgings Limited"
+  },
+  {
+    "symbol": "HARIOMPIPE",
+    "token": 2295809,
+    "price": 100.0,
+    "name": "Hariom Pipe Industries Limited"
+  },
+  {
+    "symbol": "HARSHA",
+    "token": 2857473,
+    "price": 100.0,
+    "name": "Harsha Engineers International Limited"
+  },
+  {
+    "symbol": "HAVELLS",
+    "token": 2513665,
+    "price": 100.0,
+    "name": "Havells India Limited"
+  },
+  {
+    "symbol": "HBLENGINE",
+    "token": 3575297,
+    "price": 100.0,
+    "name": "HBL Engineering Limited"
+  },
+  {
+    "symbol": "HCG",
+    "token": 3982081,
+    "price": 100.0,
+    "name": "Healthcare Global Enterprises Limited"
+  },
+  {
+    "symbol": "HCLTECH",
+    "token": 1850625,
+    "price": 100.0,
+    "name": "HCL Technologies Limited"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "token": 341249,
+    "price": 100.0,
+    "name": "HDFC Bank Limited"
+  },
+  {
+    "symbol": "HDFCLIFE",
+    "token": 119553,
+    "price": 100.0,
+    "name": "HDFC Life Insurance Company Limited"
+  },
+  {
+    "symbol": "HERITGFOOD",
+    "token": 1177089,
+    "price": 100.0,
+    "name": "Heritage Foods Limited"
+  },
+  {
+    "symbol": "HEROMOTOCO",
+    "token": 345089,
+    "price": 100.0,
+    "name": "Hero MotoCorp Limited"
+  },
+  {
+    "symbol": "HESTERBIO",
+    "token": 1804289,
+    "price": 100.0,
+    "name": "Hester Biosciences Limited"
+  },
+  {
+    "symbol": "HEXT",
+    "token": 7594497,
+    "price": 100.0,
+    "name": "Hexaware Technologies Limited"
+  },
+  {
+    "symbol": "HGS",
+    "token": 3766273,
+    "price": 100.0,
+    "name": "Hinduja Global Solutions Limited"
+  },
+  {
+    "symbol": "HIKAL",
+    "token": 2475009,
+    "price": 100.0,
+    "name": "Hikal Limited"
+  },
+  {
+    "symbol": "HINDALCO",
+    "token": 348929,
+    "price": 100.0,
+    "name": "Hindalco Industries Limited"
+  },
+  {
+    "symbol": "HINDCOPPER",
+    "token": 4592385,
+    "price": 100.0,
+    "name": "Hindustan Copper Limited"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "token": 356865,
+    "price": 100.0,
+    "name": "Hindustan Unilever Limited"
+  },
+  {
+    "symbol": "HINDWAREAP",
+    "token": 4066049,
+    "price": 100.0,
+    "name": "Hindware Home Innovation Limited"
+  },
+  {
+    "symbol": "HIRECT",
+    "token": 3555841,
+    "price": 100.0,
+    "name": "Hind Rectifiers Limited"
+  },
+  {
+    "symbol": "HITECHCORP",
+    "token": 3881217,
+    "price": 100.0,
+    "name": "Hitech Corporation Limited"
+  },
+  {
+    "symbol": "HNDFDS",
+    "token": 3116289,
+    "price": 100.0,
+    "name": "Hindustan Foods Limited"
+  },
+  {
+    "symbol": "HONASA",
+    "token": 5072129,
+    "price": 100.0,
+    "name": "Honasa Consumer Limited"
+  },
+  {
+    "symbol": "HPL",
+    "token": 4781825,
+    "price": 100.0,
+    "name": "HPL Electric & Power Limited"
+  },
+  {
+    "symbol": "HSCL",
+    "token": 3669505,
+    "price": 100.0,
+    "name": "Himadri Speciality Chemical Limited"
+  },
+  {
+    "symbol": "HUBTOWN",
+    "token": 3635969,
+    "price": 100.0,
+    "name": "Hubtown Limited"
+  },
+  {
+    "symbol": "HUDCO",
+    "token": 5331201,
+    "price": 100.0,
+    "name": "Housing & Urban Development Corporation Limited"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "token": 1270529,
+    "price": 100.0,
+    "name": "ICICI Bank Limited"
+  },
+  {
+    "symbol": "ICICIGI",
+    "token": 5573121,
+    "price": 100.0,
+    "name": "ICICI Lombard General Insurance Company Limited"
+  },
+  {
+    "symbol": "ICICIPRULI",
+    "token": 4774913,
+    "price": 100.0,
+    "name": "ICICI Prudential Life Insurance Company Limited"
+  },
+  {
+    "symbol": "ICIL",
+    "token": 3068673,
+    "price": 100.0,
+    "name": "Indo Count Industries Limited"
+  },
+  {
+    "symbol": "IDEAFORGE",
+    "token": 4387841,
+    "price": 100.0,
+    "name": "Ideaforge Technology Limited"
+  },
+  {
+    "symbol": "IGIL",
+    "token": 7264769,
+    "price": 100.0,
+    "name": "International Gemmological Institute (India) Limited"
+  },
+  {
+    "symbol": "IGL",
+    "token": 2883073,
+    "price": 100.0,
+    "name": "Indraprastha Gas Limited"
+  },
+  {
+    "symbol": "IGPL",
+    "token": 3606017,
+    "price": 100.0,
+    "name": "IG Petrochemicals Limited"
+  },
+  {
+    "symbol": "IIFL",
+    "token": 3023105,
+    "price": 100.0,
+    "name": "IIFL Finance Limited"
+  },
+  {
+    "symbol": "IIFLCAPS",
+    "token": 3346433,
+    "price": 100.0,
+    "name": "IIFL Capital Services Limited"
+  },
+  {
+    "symbol": "IKIO",
+    "token": 4306433,
+    "price": 100.0,
+    "name": "IKIO Technologies Limited"
+  },
+  {
+    "symbol": "IKS",
+    "token": 7200001,
+    "price": 100.0,
+    "name": "Inventurus Knowledge Solutions Limited"
+  },
+  {
+    "symbol": "IMFA",
+    "token": 4924161,
+    "price": 100.0,
+    "name": "Indian Metals & Ferro Alloys Limited"
+  },
+  {
+    "symbol": "IMPAL",
+    "token": 3074305,
+    "price": 100.0,
+    "name": "India Motor Parts and Accessories Limited"
+  },
+  {
+    "symbol": "INDGN",
+    "token": 6065409,
+    "price": 100.0,
+    "name": "Indegene Limited"
+  },
+  {
+    "symbol": "INDIAMART",
+    "token": 2745857,
+    "price": 100.0,
+    "name": "Indiamart Intermesh Limited"
+  },
+  {
+    "symbol": "INDIANB",
+    "token": 3663105,
+    "price": 100.0,
+    "name": "Indian Bank"
+  },
+  {
+    "symbol": "INDIANCARD",
+    "token": 1132033,
+    "price": 100.0,
+    "name": "Indian Card Clothing Company Limited"
+  },
+  {
+    "symbol": "INDNIPPON",
+    "token": 1215233,
+    "price": 100.0,
+    "name": "India Nippon Electricals Limited"
+  },
+  {
+    "symbol": "INDOCO",
+    "token": 2989313,
+    "price": 100.0,
+    "name": "Indoco Remedies Limited"
+  },
+  {
+    "symbol": "INDOFARM",
+    "token": 7430401,
+    "price": 100.0,
+    "name": "Indo Farm Equipment Limited"
+  },
+  {
+    "symbol": "INDOTECH",
+    "token": 3398401,
+    "price": 100.0,
+    "name": "Indo Tech Transformers Limited"
+  },
+  {
+    "symbol": "INDRAMEDCO",
+    "token": 1216257,
+    "price": 100.0,
+    "name": "Indraprastha Medical Corporation Limited"
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "token": 1346049,
+    "price": 100.0,
+    "name": "IndusInd Bank Limited"
+  },
+  {
+    "symbol": "INDUSTOWER",
+    "token": 7458561,
+    "price": 100.0,
+    "name": "Indus Towers Limited"
+  },
+  {
+    "symbol": "INFOBEAN",
+    "token": 2822913,
+    "price": 100.0,
+    "name": "InfoBeans Technologies Limited"
+  },
+  {
+    "symbol": "INFY",
+    "token": 408065,
+    "price": 100.0,
+    "name": "Infosys Limited"
+  },
+  {
+    "symbol": "INNOVACAP",
+    "token": 5391873,
+    "price": 100.0,
+    "name": "Innova Captab Limited"
+  },
+  {
+    "symbol": "INOXINDIA",
+    "token": 5275393,
+    "price": 100.0,
+    "name": "INOX India Limited"
+  },
+  {
+    "symbol": "INSECTICID",
+    "token": 3752193,
+    "price": 100.0,
+    "name": "Insecticides (India) Limited"
+  },
+  {
+    "symbol": "INTELLECT",
+    "token": 1517057,
+    "price": 100.0,
+    "name": "Intellect Design Arena Limited"
+  },
+  {
+    "symbol": "IPL",
+    "token": 1263105,
+    "price": 100.0,
+    "name": "India Pesticides Limited"
+  },
+  {
+    "symbol": "IRCON",
+    "token": 1276417,
+    "price": 100.0,
+    "name": "Ircon International Limited"
+  },
+  {
+    "symbol": "IRCTC",
+    "token": 3484417,
+    "price": 100.0,
+    "name": "Indian Railway Catering And Tourism Corporation Limited"
+  },
+  {
+    "symbol": "IRMENERGY",
+    "token": 5016833,
+    "price": 100.0,
+    "name": "IRM Energy Limited"
+  },
+  {
+    "symbol": "ITC",
+    "token": 424961,
+    "price": 100.0,
+    "name": "ITC Limited"
+  },
+  {
+    "symbol": "ITCHOTELS",
+    "token": 7488257,
+    "price": 100.0,
+    "name": "ITC Hotels Limited"
+  },
+  {
+    "symbol": "ITDC",
+    "token": 4940545,
+    "price": 100.0,
+    "name": "India Tourism Development Corporation Limited"
+  },
+  {
+    "symbol": "ITDCEM",
+    "token": 1439233,
+    "price": 100.0,
+    "name": "ITD Cementation India Limited"
+  },
+  {
+    "symbol": "IXIGO",
+    "token": 6161153,
+    "price": 100.0,
+    "name": "Le Travenues Technology Limited"
+  },
+  {
+    "symbol": "J&KBANK",
+    "token": 1442049,
+    "price": 100.0,
+    "name": "The Jammu & Kashmir Bank Limited"
+  },
+  {
+    "symbol": "JAGSNPHARM",
+    "token": 1128961,
+    "price": 100.0,
+    "name": "Jagsonpal Pharmaceuticals Limited"
+  },
+  {
+    "symbol": "JAICORPLTD",
+    "token": 1316609,
+    "price": 100.0,
+    "name": "Jai Corp Limited"
+  },
+  {
+    "symbol": "JASH",
+    "token": 3579393,
+    "price": 100.0,
+    "name": "Jash Engineering Limited"
+  },
+  {
+    "symbol": "JAYAGROGN",
+    "token": 1034497,
+    "price": 100.0,
+    "name": "Jayant Agro Organics Limited"
+  },
+  {
+    "symbol": "JBMA",
+    "token": 2983681,
+    "price": 100.0,
+    "name": "JBM Auto Limited"
+  },
+  {
+    "symbol": "JCHAC",
+    "token": 1149697,
+    "price": 100.0,
+    "name": "Johnson Controls - Hitachi Air Conditioning India Limited"
+  },
+  {
+    "symbol": "JGCHEM",
+    "token": 5902337,
+    "price": 100.0,
+    "name": "J.G.Chemicals Limited"
+  },
+  {
+    "symbol": "JINDALPHOT",
+    "token": 3006209,
+    "price": 100.0,
+    "name": "Jindal Photo Limited"
+  },
+  {
+    "symbol": "JINDALSTEL",
+    "token": 1723649,
+    "price": 100.0,
+    "name": "JINDAL STEEL LIMITED"
+  },
+  {
+    "symbol": "JINDRILL",
+    "token": 3552001,
+    "price": 100.0,
+    "name": "Jindal Drilling And Industries Limited"
+  },
+  {
+    "symbol": "JIOFIN",
+    "token": 4644609,
+    "price": 100.0,
+    "name": "Jio Financial Services Limited"
+  },
+  {
+    "symbol": "JITFINFRA",
+    "token": 5040897,
+    "price": 100.0,
+    "name": "JITF Infralogistics Limited"
+  },
+  {
+    "symbol": "JKIL",
+    "token": 3908097,
+    "price": 100.0,
+    "name": "J.Kumar Infraprojects Limited"
+  },
+  {
+    "symbol": "JKLAKSHMI",
+    "token": 3453697,
+    "price": 100.0,
+    "name": "JK Lakshmi Cement Limited"
+  },
+  {
+    "symbol": "JKPAPER",
+    "token": 3036161,
+    "price": 100.0,
+    "name": "JK Paper Limited"
+  },
+  {
+    "symbol": "JKTYRE",
+    "token": 3695361,
+    "price": 100.0,
+    "name": "JK Tyre & Industries Limited"
+  },
+  {
+    "symbol": "JLHL",
+    "token": 4749569,
+    "price": 100.0,
+    "name": "Jupiter Life Line Hospitals Limited"
+  },
+  {
+    "symbol": "JNKINDIA",
+    "token": 6046977,
+    "price": 100.0,
+    "name": "JNK India Limited"
+  },
+  {
+    "symbol": "JOCIL",
+    "token": 4333313,
+    "price": 100.0,
+    "name": "Jocil Limited"
+  },
+  {
+    "symbol": "JPOLYINVST",
+    "token": 8065793,
+    "price": 100.0,
+    "name": "Jindal Poly Investment and Finance Company Limited"
+  },
+  {
+    "symbol": "JSFB",
+    "token": 5801729,
+    "price": 100.0,
+    "name": "Jana Small Finance Bank Limited"
+  },
+  {
+    "symbol": "JSL",
+    "token": 2876417,
+    "price": 100.0,
+    "name": "Jindal Stainless Limited"
+  },
+  {
+    "symbol": "JSWENERGY",
+    "token": 4574465,
+    "price": 100.0,
+    "name": "JSW Energy Limited"
+  },
+  {
+    "symbol": "JSWINFRA",
+    "token": 4869121,
+    "price": 100.0,
+    "name": "JSW Infrastructure Limited"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "token": 3001089,
+    "price": 100.0,
+    "name": "JSW Steel Limited"
+  },
+  {
+    "symbol": "JUBLFOOD",
+    "token": 4632577,
+    "price": 100.0,
+    "name": "Jubilant Foodworks Limited"
+  },
+  {
+    "symbol": "JUNIPER",
+    "token": 5842945,
+    "price": 100.0,
+    "name": "Juniper Hotels Limited"
+  },
+  {
+    "symbol": "JUSTDIAL",
+    "token": 7670273,
+    "price": 100.0,
+    "name": "Just Dial Limited"
+  },
+  {
+    "symbol": "JWL",
+    "token": 5177345,
+    "price": 100.0,
+    "name": "Jupiter Wagons Limited"
+  },
+  {
+    "symbol": "JYOTHYLAB",
+    "token": 3877377,
+    "price": 100.0,
+    "name": "Jyothy Labs Limited"
+  },
+  {
+    "symbol": "JYOTICNC",
+    "token": 5461505,
+    "price": 100.0,
+    "name": "Jyoti CNC Automation Limited"
+  },
+  {
+    "symbol": "KALYANIFRG",
+    "token": 3879937,
+    "price": 100.0,
+    "name": "Kalyani Forge Limited"
+  },
+  {
+    "symbol": "KAPSTON",
+    "token": 4855553,
+    "price": 100.0,
+    "name": "Kapston Services Limited"
+  },
+  {
+    "symbol": "KDDL",
+    "token": 3816449,
+    "price": 100.0,
+    "name": "KDDL Limited"
+  },
+  {
+    "symbol": "KEC",
+    "token": 3394561,
+    "price": 100.0,
+    "name": "KEC International Limited"
+  },
+  {
+    "symbol": "KEYFINSERV",
+    "token": 1064193,
+    "price": 100.0,
+    "name": "Keynote Financial Services Limited"
+  },
+  {
+    "symbol": "KFINTECH",
+    "token": 3419905,
+    "price": 100.0,
+    "name": "Kfin Technologies Limited"
+  },
+  {
+    "symbol": "KIMS",
+    "token": 1240833,
+    "price": 100.0,
+    "name": "Krishna Institute of Medical Sciences Limited"
+  },
+  {
+    "symbol": "KIOCL",
+    "token": 4896257,
+    "price": 100.0,
+    "name": "KIOCL Limited"
+  },
+  {
+    "symbol": "KIRIINDUS",
+    "token": 4259585,
+    "price": 100.0,
+    "name": "Kiri Industries Limited"
+  },
+  {
+    "symbol": "KIRLOSBROS",
+    "token": 4756737,
+    "price": 100.0,
+    "name": "Kirloskar Brothers Limited"
+  },
+  {
+    "symbol": "KIRLOSENG",
+    "token": 5359617,
+    "price": 100.0,
+    "name": "Kirloskar Oil Engines Limited"
+  },
+  {
+    "symbol": "KIRLPNU",
+    "token": 3886081,
+    "price": 100.0,
+    "name": "Kirloskar Pneumatic Company Limited"
+  },
+  {
+    "symbol": "KKCL",
+    "token": 3425537,
+    "price": 100.0,
+    "name": "Kewal Kiran Clothing Limited"
+  },
+  {
+    "symbol": "KMEW",
+    "token": 6933505,
+    "price": 100.0,
+    "name": "Knowledge Marine & Engineering Works Limited"
+  },
+  {
+    "symbol": "KNRCON",
+    "token": 3912449,
+    "price": 100.0,
+    "name": "KNR Constructions Limited"
+  },
+  {
+    "symbol": "KOLTEPATIL",
+    "token": 3871745,
+    "price": 100.0,
+    "name": "Kolte - Patil Developers Limited"
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "token": 492033,
+    "price": 100.0,
+    "name": "Kotak Mahindra Bank Limited"
+  },
+  {
+    "symbol": "KOTHARIPET",
+    "token": 1176065,
+    "price": 100.0,
+    "name": "Kothari Petrochemicals Limited"
+  },
+  {
+    "symbol": "KPEL",
+    "token": 6932225,
+    "price": 100.0,
+    "name": "K.P. Energy Limited"
+  },
+  {
+    "symbol": "KPIGREEN",
+    "token": 1307649,
+    "price": 100.0,
+    "name": "KPI Green Energy Limited"
+  },
+  {
+    "symbol": "KPITTECH",
+    "token": 2478849,
+    "price": 100.0,
+    "name": "KPIT Technologies Limited"
+  },
+  {
+    "symbol": "KPRMILL",
+    "token": 3817473,
+    "price": 100.0,
+    "name": "K.P.R. Mill Limited"
+  },
+  {
+    "symbol": "KRBL",
+    "token": 2707713,
+    "price": 100.0,
+    "name": "KRBL Limited"
+  },
+  {
+    "symbol": "KRISHANA",
+    "token": 3288833,
+    "price": 100.0,
+    "name": "Krishana Phoschem Limited"
+  },
+  {
+    "symbol": "KRN",
+    "token": 6564609,
+    "price": 100.0,
+    "name": "KRN Heat Exchanger and Refrigeration Limited"
+  },
+  {
+    "symbol": "KRONOX",
+    "token": 6150401,
+    "price": 100.0,
+    "name": "Kronox Lab Sciences Limited"
+  },
+  {
+    "symbol": "KRSNAA",
+    "token": 1371905,
+    "price": 100.0,
+    "name": "Krsnaa Diagnostics Limited"
+  },
+  {
+    "symbol": "KRYSTAL",
+    "token": 5932801,
+    "price": 100.0,
+    "name": "Krystal Integrated Services Limited"
+  },
+  {
+    "symbol": "KSCL",
+    "token": 3832833,
+    "price": 100.0,
+    "name": "Kaveri Seed Company Limited"
+  },
+  {
+    "symbol": "KSL",
+    "token": 4835585,
+    "price": 100.0,
+    "name": "Kalyani Steels Limited"
+  },
+  {
+    "symbol": "KSOLVES",
+    "token": 2831361,
+    "price": 100.0,
+    "name": "Ksolves India Limited"
+  },
+  {
+    "symbol": "KTKBANK",
+    "token": 2061825,
+    "price": 100.0,
+    "name": "The Karnataka Bank Limited"
+  },
+  {
+    "symbol": "LANDMARK",
+    "token": 3398657,
+    "price": 100.0,
+    "name": "Landmark Cars Limited"
+  },
+  {
+    "symbol": "LAOPALA",
+    "token": 3692289,
+    "price": 100.0,
+    "name": "La Opala RG Limited"
+  },
+  {
+    "symbol": "LATENTVIEW",
+    "token": 1745409,
+    "price": 100.0,
+    "name": "Latent View Analytics Limited"
+  },
+  {
+    "symbol": "LAURUSLABS",
+    "token": 4923905,
+    "price": 100.0,
+    "name": "Laurus Labs Limited"
+  },
+  {
+    "symbol": "LAXMIDENTL",
+    "token": 7467777,
+    "price": 100.0,
+    "name": "Laxmi Dental Limited"
+  },
+  {
+    "symbol": "LFIC",
+    "token": 2022913,
+    "price": 100.0,
+    "name": "Lakshmi Finance & Industrial Corporation Limited"
+  },
+  {
+    "symbol": "LGBBROSLTD",
+    "token": 4690177,
+    "price": 100.0,
+    "name": "LG Balakrishnan & Bros Limited"
+  },
+  {
+    "symbol": "LGHL",
+    "token": 5088257,
+    "price": 100.0,
+    "name": "Laxmi Goldorna House Limited"
+  },
+  {
+    "symbol": "LICI",
+    "token": 2426881,
+    "price": 100.0,
+    "name": "Life Insurance Corporation Of India"
+  },
+  {
+    "symbol": "LINCOLN",
+    "token": 2968577,
+    "price": 100.0,
+    "name": "Lincoln Pharmaceuticals Limited"
+  },
+  {
+    "symbol": "LLOYDSME",
+    "token": 4432129,
+    "price": 100.0,
+    "name": "Lloyds Metals And Energy Limited"
+  },
+  {
+    "symbol": "LOKESHMACH",
+    "token": 3439617,
+    "price": 100.0,
+    "name": "Lokesh Machines Limited"
+  },
+  {
+    "symbol": "LT",
+    "token": 2939649,
+    "price": 100.0,
+    "name": "Larsen & Toubro Limited"
+  },
+  {
+    "symbol": "LTF",
+    "token": 6386689,
+    "price": 100.0,
+    "name": "L&T Finance Limited"
+  },
+  {
+    "symbol": "LTFOODS",
+    "token": 3536897,
+    "price": 100.0,
+    "name": "LT Foods Limited"
+  },
+  {
+    "symbol": "LUMAXTECH",
+    "token": 3587585,
+    "price": 100.0,
+    "name": "Lumax Auto Technologies Limited"
+  },
+  {
+    "symbol": "LUPIN",
+    "token": 2672641,
+    "price": 100.0,
+    "name": "Lupin Limited"
+  },
+  {
+    "symbol": "LUXIND",
+    "token": 2893057,
+    "price": 100.0,
+    "name": "Lux Industries Limited"
+  },
+  {
+    "symbol": "M&M",
+    "token": 519937,
+    "price": 100.0,
+    "name": "Mahindra & Mahindra Limited"
+  },
+  {
+    "symbol": "M&MFIN",
+    "token": 3400961,
+    "price": 100.0,
+    "name": "Mahindra & Mahindra Financial Services Limited"
+  },
+  {
+    "symbol": "MACPOWER",
+    "token": 5720833,
+    "price": 100.0,
+    "name": "Macpower CNC Machines Limited"
+  },
+  {
+    "symbol": "MAGADSUGAR",
+    "token": 5476353,
+    "price": 100.0,
+    "name": "Magadh Sugar & Energy Limited"
+  },
+  {
+    "symbol": "MAHASTEEL",
+    "token": 4486913,
+    "price": 100.0,
+    "name": "Mahamaya Steel Industries Limited"
+  },
+  {
+    "symbol": "MAHEPC",
+    "token": 4506369,
+    "price": 100.0,
+    "name": "Mahindra EPC Irrigation Limited"
+  },
+  {
+    "symbol": "MAHLIFE",
+    "token": 2060801,
+    "price": 100.0,
+    "name": "Mahindra Lifespace Developers Limited"
+  },
+  {
+    "symbol": "MAITHANALL",
+    "token": 6281729,
+    "price": 100.0,
+    "name": "Maithan Alloys Limited"
+  },
+  {
+    "symbol": "MALLCOM",
+    "token": 2039041,
+    "price": 100.0,
+    "name": "Mallcom (India) Limited"
+  },
+  {
+    "symbol": "MAMATA",
+    "token": 7343873,
+    "price": 100.0,
+    "name": "Mamata Machinery Limited"
+  },
+  {
+    "symbol": "MANAPPURAM",
+    "token": 4879617,
+    "price": 100.0,
+    "name": "Manappuram Finance Limited"
+  },
+  {
+    "symbol": "MANCREDIT",
+    "token": 6354689,
+    "price": 100.0,
+    "name": "Mangal Credit and Fincorp Limited"
+  },
+  {
+    "symbol": "MANGCHEFER",
+    "token": 3841793,
+    "price": 100.0,
+    "name": "Mangalore Chemicals & Fertilizers Limited"
+  },
+  {
+    "symbol": "MANINDS",
+    "token": 3042305,
+    "price": 100.0,
+    "name": "Man Industries (India) Limited"
+  },
+  {
+    "symbol": "MANINFRA",
+    "token": 4665857,
+    "price": 100.0,
+    "name": "Man Infraconstruction Limited"
+  },
+  {
+    "symbol": "MANKIND",
+    "token": 3937281,
+    "price": 100.0,
+    "name": "Mankind Pharma Limited"
+  },
+  {
+    "symbol": "MANOMAY",
+    "token": 3520769,
+    "price": 100.0,
+    "name": "Manomay Tex India Limited"
+  },
+  {
+    "symbol": "MANORAMA",
+    "token": 2618113,
+    "price": 100.0,
+    "name": "Manorama Industries Limited"
+  },
+  {
+    "symbol": "MANYAVAR",
+    "token": 2090753,
+    "price": 100.0,
+    "name": "Vedant Fashions Limited"
+  },
+  {
+    "symbol": "MAPMYINDIA",
+    "token": 1850113,
+    "price": 100.0,
+    "name": "C.E. Info Systems Limited"
+  },
+  {
+    "symbol": "MARATHON",
+    "token": 4776705,
+    "price": 100.0,
+    "name": "Marathon Nextgen Realty Limited"
+  },
+  {
+    "symbol": "MARICO",
+    "token": 1041153,
+    "price": 100.0,
+    "name": "Marico Limited"
+  },
+  {
+    "symbol": "MARKSANS",
+    "token": 2708225,
+    "price": 100.0,
+    "name": "Marksans Pharma Limited"
+  },
+  {
+    "symbol": "MARUTI",
+    "token": 2815745,
+    "price": 100.0,
+    "name": "Maruti Suzuki India Limited"
+  },
+  {
+    "symbol": "MATRIMONY",
+    "token": 5561857,
+    "price": 100.0,
+    "name": "Matrimony.Com Limited"
+  },
+  {
+    "symbol": "MAXESTATES",
+    "token": 5029377,
+    "price": 100.0,
+    "name": "Max Estates Limited"
+  },
+  {
+    "symbol": "MAXHEALTH",
+    "token": 5728513,
+    "price": 100.0,
+    "name": "Max Healthcare Institute Limited"
+  },
+  {
+    "symbol": "MAXIND",
+    "token": 5741569,
+    "price": 100.0,
+    "name": "Max India Limited"
+  },
+  {
+    "symbol": "MAYURUNIQ",
+    "token": 7399937,
+    "price": 100.0,
+    "name": "Mayur Uniquoters Ltd"
+  },
+  {
+    "symbol": "MAZDA",
+    "token": 4829697,
+    "price": 100.0,
+    "name": "Mazda Limited"
+  },
+  {
+    "symbol": "MBAPL",
+    "token": 3247617,
+    "price": 100.0,
+    "name": "Madhya Bharat Agro Products Limited"
+  },
+  {
+    "symbol": "MEDANTA",
+    "token": 3060737,
+    "price": 100.0,
+    "name": "Global Health Limited"
+  },
+  {
+    "symbol": "MEDIASSIST",
+    "token": 5556481,
+    "price": 100.0,
+    "name": "Medi Assist Healthcare Services Limited"
+  },
+  {
+    "symbol": "MEDICAMEQ",
+    "token": 1607169,
+    "price": 100.0,
+    "name": "Medicamen Biotech Limited"
+  },
+  {
+    "symbol": "MEDPLUS",
+    "token": 1857025,
+    "price": 100.0,
+    "name": "Medplus Health Services Limited"
+  },
+  {
+    "symbol": "MEGASTAR",
+    "token": 2087169,
+    "price": 100.0,
+    "name": "Megastar Foods Limited"
+  },
+  {
+    "symbol": "METROBRAND",
+    "token": 1853953,
+    "price": 100.0,
+    "name": "Metro Brands Limited"
+  },
+  {
+    "symbol": "METROPOLIS",
+    "token": 2452737,
+    "price": 100.0,
+    "name": "Metropolis Healthcare Limited"
+  },
+  {
+    "symbol": "MGL",
+    "token": 4488705,
+    "price": 100.0,
+    "name": "Mahanagar Gas Limited"
+  },
+  {
+    "symbol": "MHLXMIRU",
+    "token": 2018817,
+    "price": 100.0,
+    "name": "Mahalaxmi Rubtech Limited"
+  },
+  {
+    "symbol": "MHRIL",
+    "token": 4437249,
+    "price": 100.0,
+    "name": "Mahindra Holidays & Resorts India Limited"
+  },
+  {
+    "symbol": "MINDACORP",
+    "token": 6629633,
+    "price": 100.0,
+    "name": "Minda Corporation Limited"
+  },
+  {
+    "symbol": "MMFL",
+    "token": 3544065,
+    "price": 100.0,
+    "name": "MM Forgings Limited"
+  },
+  {
+    "symbol": "MMP",
+    "token": 4197121,
+    "price": 100.0,
+    "name": "MMP Industries Limited"
+  },
+  {
+    "symbol": "MOBIKWIK",
+    "token": 7179777,
+    "price": 100.0,
+    "name": "One Mobikwik Systems Limited"
+  },
+  {
+    "symbol": "MOIL",
+    "token": 5332481,
+    "price": 100.0,
+    "name": "MOIL Limited"
+  },
+  {
+    "symbol": "MOLDTECH",
+    "token": 4512001,
+    "price": 100.0,
+    "name": "Mold-Tek Technologies Limited"
+  },
+  {
+    "symbol": "MOLDTKPAC",
+    "token": 1718529,
+    "price": 100.0,
+    "name": "Mold-Tek Packaging Limited"
+  },
+  {
+    "symbol": "MONARCH",
+    "token": 1965825,
+    "price": 100.0,
+    "name": "Monarch Networth Capital Limited"
+  },
+  {
+    "symbol": "MONTECARLO",
+    "token": 1520129,
+    "price": 100.0,
+    "name": "Monte Carlo Fashions Limited"
+  },
+  {
+    "symbol": "MOTILALOFS",
+    "token": 3826433,
+    "price": 100.0,
+    "name": "Motilal Oswal Financial Services Limited"
+  },
+  {
+    "symbol": "MPHASIS",
+    "token": 1152769,
+    "price": 100.0,
+    "name": "MphasiS Limited"
+  },
+  {
+    "symbol": "MPSLTD",
+    "token": 2707969,
+    "price": 100.0,
+    "name": "MPS Limited"
+  },
+  {
+    "symbol": "MSTCLTD",
+    "token": 2395137,
+    "price": 100.0,
+    "name": "Mstc Limited"
+  },
+  {
+    "symbol": "MUTHOOTCAP",
+    "token": 2666241,
+    "price": 100.0,
+    "name": "Muthoot Capital Services Limited"
+  },
+  {
+    "symbol": "MUTHOOTFIN",
+    "token": 6054401,
+    "price": 100.0,
+    "name": "Muthoot Finance Limited"
+  },
+  {
+    "symbol": "MUTHOOTMF",
+    "token": 5332737,
+    "price": 100.0,
+    "name": "Muthoot Microfin Limited"
+  },
+  {
+    "symbol": "MVGJL",
+    "token": 4867841,
+    "price": 100.0,
+    "name": "Manoj Vaibhav Gems N Jewellers Limited"
+  },
+  {
+    "symbol": "NAHARPOLY",
+    "token": 3697921,
+    "price": 100.0,
+    "name": "Nahar Poly Films Limited"
+  },
+  {
+    "symbol": "NAHARSPING",
+    "token": 3696641,
+    "price": 100.0,
+    "name": "Nahar Spinning Mills Limited"
+  },
+  {
+    "symbol": "NATCAPSUQ",
+    "token": 7573249,
+    "price": 100.0,
+    "name": "Natural Capsules Limited"
+  },
+  {
+    "symbol": "NATCOPHARM",
+    "token": 1003009,
+    "price": 100.0,
+    "name": "Natco Pharma Limited"
+  },
+  {
+    "symbol": "NAUKRI",
+    "token": 3520257,
+    "price": 100.0,
+    "name": "Info Edge (India) Limited"
+  },
+  {
+    "symbol": "NAVA",
+    "token": 1027585,
+    "price": 100.0,
+    "name": "NAVA LIMITED"
+  },
+  {
+    "symbol": "NCLIND",
+    "token": 3709441,
+    "price": 100.0,
+    "name": "NCL Industries Limited"
+  },
+  {
+    "symbol": "NDRAUTO",
+    "token": 5697281,
+    "price": 100.0,
+    "name": "Ndr Auto Components Limited"
+  },
+  {
+    "symbol": "NEOGEN",
+    "token": 2538753,
+    "price": 100.0,
+    "name": "Neogen Chemicals Limited"
+  },
+  {
+    "symbol": "NESCO",
+    "token": 3944705,
+    "price": 100.0,
+    "name": "Nesco Limited"
+  },
+  {
+    "symbol": "NESTLEIND",
+    "token": 4598529,
+    "price": 100.0,
+    "name": "Nestle India Limited"
+  },
+  {
+    "symbol": "NGLFINE",
+    "token": 2630913,
+    "price": 100.0,
+    "name": "NGL Fine-Chem Limited"
+  },
+  {
+    "symbol": "NH",
+    "token": 3031041,
+    "price": 100.0,
+    "name": "Narayana Hrudayalaya Ltd."
+  },
+  {
+    "symbol": "NIBE",
+    "token": 7548673,
+    "price": 100.0,
+    "name": "NIBE Limited"
+  },
+  {
+    "symbol": "NIITMTS",
+    "token": 4543233,
+    "price": 100.0,
+    "name": "NIIT Learning Systems Limited"
+  },
+  {
+    "symbol": "NINSYS",
+    "token": 3633665,
+    "price": 100.0,
+    "name": "NINtec Systems Limited"
+  },
+  {
+    "symbol": "NIPPOBATRY",
+    "token": 1736193,
+    "price": 100.0,
+    "name": "Indo-National Limited"
+  },
+  {
+    "symbol": "NITINSPIN",
+    "token": 3372801,
+    "price": 100.0,
+    "name": "Nitin Spinners Limited"
+  },
+  {
+    "symbol": "NLCINDIA",
+    "token": 2197761,
+    "price": 100.0,
+    "name": "NLC India Limited"
+  },
+  {
+    "symbol": "NORTHARC",
+    "token": 6509057,
+    "price": 100.0,
+    "name": "Northern Arc Capital Limited"
+  },
+  {
+    "symbol": "NRBBEARING",
+    "token": 1933569,
+    "price": 100.0,
+    "name": "NRB Bearing Limited"
+  },
+  {
+    "symbol": "NTPC",
+    "token": 2977281,
+    "price": 100.0,
+    "name": "NTPC Limited"
+  },
+  {
+    "symbol": "NUCLEUS",
+    "token": 2762497,
+    "price": 100.0,
+    "name": "Nucleus Software Exports Limited"
+  },
+  {
+    "symbol": "NUVOCO",
+    "token": 1389057,
+    "price": 100.0,
+    "name": "Nuvoco Vistas Corporation Limited"
+  },
+  {
+    "symbol": "NYKAA",
+    "token": 1675521,
+    "price": 100.0,
+    "name": "FSN E-Commerce Ventures Limited"
+  },
+  {
+    "symbol": "OAL",
+    "token": 2756609,
+    "price": 100.0,
+    "name": "Oriental Aromatics Limited"
+  },
+  {
+    "symbol": "OBEROIRLTY",
+    "token": 5181953,
+    "price": 100.0,
+    "name": "Oberoi Realty Limited"
+  },
+  {
+    "symbol": "OIL",
+    "token": 4464129,
+    "price": 100.0,
+    "name": "Oil India Limited"
+  },
+  {
+    "symbol": "OLECTRA",
+    "token": 2723073,
+    "price": 100.0,
+    "name": "Olectra Greentech Limited"
+  },
+  {
+    "symbol": "ONESOURCE",
+    "token": 7481345,
+    "price": 100.0,
+    "name": "Onesource Specialty Pharma Limited"
+  },
+  {
+    "symbol": "ONGC",
+    "token": 633601,
+    "price": 100.0,
+    "name": "Oil & Natural Gas Corporation Limited"
+  },
+  {
+    "symbol": "OPTIEMUS",
+    "token": 5496065,
+    "price": 100.0,
+    "name": "Optiemus Infracom Limited"
+  },
+  {
+    "symbol": "ORIENTBELL",
+    "token": 3655169,
+    "price": 100.0,
+    "name": "Orient Bell Limited"
+  },
+  {
+    "symbol": "ORIENTCEM",
+    "token": 7702785,
+    "price": 100.0,
+    "name": "Orient Cement Limited"
+  },
+  {
+    "symbol": "ORIENTTECH",
+    "token": 6390017,
+    "price": 100.0,
+    "name": "Orient Technologies Limited"
+  },
+  {
+    "symbol": "PANACEABIO",
+    "token": 1038081,
+    "price": 100.0,
+    "name": "Panacea Biotec Limited"
+  },
+  {
+    "symbol": "PANAMAPET",
+    "token": 6500353,
+    "price": 100.0,
+    "name": "Panama Petrochem Limited"
+  },
+  {
+    "symbol": "PANSARI",
+    "token": 1572097,
+    "price": 100.0,
+    "name": "Pansari Developers Limited"
+  },
+  {
+    "symbol": "PARADEEP",
+    "token": 2493697,
+    "price": 100.0,
+    "name": "Paradeep Phosphates Limited"
+  },
+  {
+    "symbol": "PARAGMILK",
+    "token": 4385281,
+    "price": 100.0,
+    "name": "Parag Milk Foods Limited"
+  },
+  {
+    "symbol": "PARAS",
+    "token": 1513217,
+    "price": 100.0,
+    "name": "Paras Defence and Space Technologies Limited"
+  },
+  {
+    "symbol": "PARKHOTELS",
+    "token": 5798145,
+    "price": 100.0,
+    "name": "Apeejay Surrendra Park Hotels Limited"
+  },
+  {
+    "symbol": "PATANJALI",
+    "token": 4359425,
+    "price": 100.0,
+    "name": "Patanjali Foods Limited"
+  },
+  {
+    "symbol": "PAYTM",
+    "token": 1716481,
+    "price": 100.0,
+    "name": "One 97 Communications Limited"
+  },
+  {
+    "symbol": "PDSL",
+    "token": 1347585,
+    "price": 100.0,
+    "name": "PDS Limited"
+  },
+  {
+    "symbol": "PENIND",
+    "token": 5278977,
+    "price": 100.0,
+    "name": "Pennar Industries Limited"
+  },
+  {
+    "symbol": "PETRONET",
+    "token": 2905857,
+    "price": 100.0,
+    "name": "Petronet LNG Limited"
+  },
+  {
+    "symbol": "PFC",
+    "token": 3660545,
+    "price": 100.0,
+    "name": "Power Finance Corporation Limited"
+  },
+  {
+    "symbol": "PGEL",
+    "token": 6491649,
+    "price": 100.0,
+    "name": "PG Electroplast Limited"
+  },
+  {
+    "symbol": "PGIL",
+    "token": 3650561,
+    "price": 100.0,
+    "name": "Pearl Global Industries Limited"
+  },
+  {
+    "symbol": "PHOENIXLTD",
+    "token": 3725313,
+    "price": 100.0,
+    "name": "The Phoenix Mills Limited"
+  },
+  {
+    "symbol": "PITTIENG",
+    "token": 3618305,
+    "price": 100.0,
+    "name": "Pitti Engineering Limited"
+  },
+  {
+    "symbol": "PIXTRANS",
+    "token": 2326273,
+    "price": 100.0,
+    "name": "Pix Transmissions Limited"
+  },
+  {
+    "symbol": "PLATIND",
+    "token": 5870081,
+    "price": 100.0,
+    "name": "Platinum Industries Limited"
+  },
+  {
+    "symbol": "PNBHOUSING",
+    "token": 4840449,
+    "price": 100.0,
+    "name": "PNB Housing Finance Limited"
+  },
+  {
+    "symbol": "PNCINFRA",
+    "token": 2402561,
+    "price": 100.0,
+    "name": "PNC Infratech Limited"
+  },
+  {
+    "symbol": "PNGJL",
+    "token": 6479873,
+    "price": 100.0,
+    "name": "P N Gadgil Jewellers Limited"
+  },
+  {
+    "symbol": "POCL",
+    "token": 3682561,
+    "price": 100.0,
+    "name": "Pondy Oxides & Chemicals Limited"
+  },
+  {
+    "symbol": "PODDARMENT",
+    "token": 4873217,
+    "price": 100.0,
+    "name": "Poddar Pigments Limited"
+  },
+  {
+    "symbol": "POKARNA",
+    "token": 4518657,
+    "price": 100.0,
+    "name": "Pokarna Limited"
+  },
+  {
+    "symbol": "POLICYBZR",
+    "token": 1703937,
+    "price": 100.0,
+    "name": "PB Fintech Limited"
+  },
+  {
+    "symbol": "POLYMED",
+    "token": 6583809,
+    "price": 100.0,
+    "name": "Poly Medicure Limited"
+  },
+  {
+    "symbol": "PONNIERODE",
+    "token": 2729217,
+    "price": 100.0,
+    "name": "Ponni Sugars (Erode) Limited"
+  },
+  {
+    "symbol": "POONAWALLA",
+    "token": 2919169,
+    "price": 100.0,
+    "name": "Poonawalla Fincorp Limited"
+  },
+  {
+    "symbol": "POWERGRID",
+    "token": 3834113,
+    "price": 100.0,
+    "name": "Power Grid Corporation of India Limited"
+  },
+  {
+    "symbol": "PPL",
+    "token": 2636033,
+    "price": 100.0,
+    "name": "Prakash Pipes Limited"
+  },
+  {
+    "symbol": "PPLPHARMA",
+    "token": 2962177,
+    "price": 100.0,
+    "name": "Piramal Pharma Limited"
+  },
+  {
+    "symbol": "PRABHA",
+    "token": 7714305,
+    "price": 100.0,
+    "name": "Prabha Energy Limited"
+  },
+  {
+    "symbol": "PRECAM",
+    "token": 3226369,
+    "price": 100.0,
+    "name": "Precision Camshafts Limited"
+  },
+  {
+    "symbol": "PREMEXPLN",
+    "token": 4453633,
+    "price": 100.0,
+    "name": "Premier Explosives Limited"
+  },
+  {
+    "symbol": "PREMIERENE",
+    "token": 6412545,
+    "price": 100.0,
+    "name": "Premier Energies Limited"
+  },
+  {
+    "symbol": "PRESTIGE",
+    "token": 5197313,
+    "price": 100.0,
+    "name": "Prestige Estates Projects Limited"
+  },
+  {
+    "symbol": "PRICOLLTD",
+    "token": 5025537,
+    "price": 100.0,
+    "name": "Pricol Limited"
+  },
+  {
+    "symbol": "PRIMESECU",
+    "token": 3037185,
+    "price": 100.0,
+    "name": "Prime Securities Limited"
+  },
+  {
+    "symbol": "PRINCEPIPE",
+    "token": 4107521,
+    "price": 100.0,
+    "name": "Prince Pipes And Fittings Limited"
+  },
+  {
+    "symbol": "PRIVISCL",
+    "token": 2259201,
+    "price": 100.0,
+    "name": "Privi Speciality Chemicals Limited"
+  },
+  {
+    "symbol": "PROTEAN",
+    "token": 7544833,
+    "price": 100.0,
+    "name": "Protean eGov Technologies Limited"
+  },
+  {
+    "symbol": "PRUDENT",
+    "token": 2445569,
+    "price": 100.0,
+    "name": "Prudent Corporate Advisory Services Limited"
+  },
+  {
+    "symbol": "PSPPROJECT",
+    "token": 5344513,
+    "price": 100.0,
+    "name": "PSP Projects Limited"
+  },
+  {
+    "symbol": "PUNJABCHEM",
+    "token": 1112065,
+    "price": 100.0,
+    "name": "Punjab Chemicals & Crop Protection Limited"
+  },
+  {
+    "symbol": "PURVA",
+    "token": 3820033,
+    "price": 100.0,
+    "name": "Puravankara Limited"
+  },
+  {
+    "symbol": "PVRINOX",
+    "token": 3365633,
+    "price": 100.0,
+    "name": "PVR INOX Limited"
+  },
+  {
+    "symbol": "PYRAMID",
+    "token": 4672001,
+    "price": 100.0,
+    "name": "Pyramid Technoplast Limited"
+  },
+  {
+    "symbol": "QPOWER",
+    "token": 7606017,
+    "price": 100.0,
+    "name": "Quality Power Electrical Equipments Limited"
+  },
+  {
+    "symbol": "QUADFUTURE",
+    "token": 7446273,
+    "price": 100.0,
+    "name": "Quadrant Future Tek Limited"
+  },
+  {
+    "symbol": "QUESS",
+    "token": 4532225,
+    "price": 100.0,
+    "name": "Quess Corp Limited"
+  },
+  {
+    "symbol": "QUICKHEAL",
+    "token": 3357697,
+    "price": 100.0,
+    "name": "Quick Heal Technologies Limited"
+  },
+  {
+    "symbol": "RACE",
+    "token": 3940097,
+    "price": 100.0,
+    "name": "Race Eco Chain Limited"
+  },
+  {
+    "symbol": "RACLGEAR",
+    "token": 6955777,
+    "price": 100.0,
+    "name": "RACL Geartech Limited"
+  },
+  {
+    "symbol": "RADICO",
+    "token": 2813441,
+    "price": 100.0,
+    "name": "Radico Khaitan Limited"
+  },
+  {
+    "symbol": "RAINBOW",
+    "token": 2408449,
+    "price": 100.0,
+    "name": "Rainbow Childrens Medicare Limited"
+  },
+  {
+    "symbol": "RAJESHEXPO",
+    "token": 1894657,
+    "price": 100.0,
+    "name": "Rajesh Exports Limited"
+  },
+  {
+    "symbol": "RAJRATAN",
+    "token": 4854273,
+    "price": 100.0,
+    "name": "Rajratan Global Wire Limited"
+  },
+  {
+    "symbol": "RAMCOIND",
+    "token": 1174273,
+    "price": 100.0,
+    "name": "Ramco Industries Limited"
+  },
+  {
+    "symbol": "RAMKY",
+    "token": 5154305,
+    "price": 100.0,
+    "name": "Ramky Infrastructure Limited"
+  },
+  {
+    "symbol": "RAMRAT",
+    "token": 2684161,
+    "price": 100.0,
+    "name": "Ram Ratna Wires Limited"
+  },
+  {
+    "symbol": "RATEGAIN",
+    "token": 1837313,
+    "price": 100.0,
+    "name": "Rategain Travel Technologies Limited"
+  },
+  {
+    "symbol": "RATNAMANI",
+    "token": 3443457,
+    "price": 100.0,
+    "name": "Ratnamani Metals & Tubes Limited"
+  },
+  {
+    "symbol": "RAYMONDLSL",
+    "token": 6418689,
+    "price": 100.0,
+    "name": "Raymond Lifestyle Limited"
+  },
+  {
+    "symbol": "RBLBANK",
+    "token": 4708097,
+    "price": 100.0,
+    "name": "RBL Bank Limited"
+  },
+  {
+    "symbol": "RECLTD",
+    "token": 3930881,
+    "price": 100.0,
+    "name": "REC Limited"
+  },
+  {
+    "symbol": "REDINGTON",
+    "token": 3649281,
+    "price": 100.0,
+    "name": "Redington Limited"
+  },
+  {
+    "symbol": "REFEX",
+    "token": 4547585,
+    "price": 100.0,
+    "name": "Refex Industries Limited"
+  },
+  {
+    "symbol": "RELAXO",
+    "token": 6201601,
+    "price": 100.0,
+    "name": "Relaxo Footwears Limited"
+  },
+  {
+    "symbol": "RELCHEMQ",
+    "token": 2470913,
+    "price": 100.0,
+    "name": "Reliance Chemotex Industries Limited"
+  },
+  {
+    "symbol": "RELIANCE",
+    "token": 738561,
+    "price": 100.0,
+    "name": "Reliance Industries Limited"
+  },
+  {
+    "symbol": "RELIGARE",
+    "token": 3857409,
+    "price": 100.0,
+    "name": "Religare Enterprises Limited"
+  },
+  {
+    "symbol": "REPCOHOME",
+    "token": 7577089,
+    "price": 100.0,
+    "name": "Repco Home Finance Limited"
+  },
+  {
+    "symbol": "REPRO",
+    "token": 3360257,
+    "price": 100.0,
+    "name": "Repro India Limited"
+  },
+  {
+    "symbol": "RESPONIND",
+    "token": 5202689,
+    "price": 100.0,
+    "name": "Responsive Industries Limited"
+  },
+  {
+    "symbol": "RHIM",
+    "token": 7977729,
+    "price": 100.0,
+    "name": "RHI MAGNESITA INDIA LIMITED"
+  },
+  {
+    "symbol": "RHL",
+    "token": 3880193,
+    "price": 100.0,
+    "name": "Robust Hotels Limited"
+  },
+  {
+    "symbol": "RISHABH",
+    "token": 4714753,
+    "price": 100.0,
+    "name": "Rishabh Instruments Limited"
+  },
+  {
+    "symbol": "RITCO",
+    "token": 2289665,
+    "price": 100.0,
+    "name": "Ritco Logistics Limited"
+  },
+  {
+    "symbol": "RKFORGE",
+    "token": 2921217,
+    "price": 100.0,
+    "name": "Ramkrishna Forgings Limited"
+  },
+  {
+    "symbol": "RML",
+    "token": 3065601,
+    "price": 100.0,
+    "name": "Rane (Madras) Limited"
+  },
+  {
+    "symbol": "ROHLTD",
+    "token": 3374593,
+    "price": 100.0,
+    "name": "Royal Orchid Hotels Limited"
+  },
+  {
+    "symbol": "ROLEXRINGS",
+    "token": 1351425,
+    "price": 100.0,
+    "name": "Rolex Rings Limited"
+  },
+  {
+    "symbol": "ROSSARI",
+    "token": 4968961,
+    "price": 100.0,
+    "name": "Rossari Biotech Limited"
+  },
+  {
+    "symbol": "ROSSTECH",
+    "token": 7002369,
+    "price": 100.0,
+    "name": "Rossell Techsys Limited"
+  },
+  {
+    "symbol": "RPEL",
+    "token": 6332161,
+    "price": 100.0,
+    "name": "Raghav Productivity Enhancers Limited"
+  },
+  {
+    "symbol": "RPGLIFE",
+    "token": 4281601,
+    "price": 100.0,
+    "name": "RPG Life Sciences Limited"
+  },
+  {
+    "symbol": "RPSGVENT",
+    "token": 2078465,
+    "price": 100.0,
+    "name": "RPSG VENTURES LIMITED"
+  },
+  {
+    "symbol": "RPTECH",
+    "token": 5803521,
+    "price": 100.0,
+    "name": "Rashi Peripherals Limited"
+  },
+  {
+    "symbol": "RRKABEL",
+    "token": 4752897,
+    "price": 100.0,
+    "name": "R R Kabel Limited"
+  },
+  {
+    "symbol": "RSYSTEMS",
+    "token": 3433985,
+    "price": 100.0,
+    "name": "R Systems International Limited"
+  },
+  {
+    "symbol": "RUSTOMJEE",
+    "token": 3128065,
+    "price": 100.0,
+    "name": "Keystone Realtors Limited"
+  },
+  {
+    "symbol": "RVNL",
+    "token": 2445313,
+    "price": 100.0,
+    "name": "Rail Vikas Nigam Limited"
+  },
+  {
+    "symbol": "RVTH",
+    "token": 6440193,
+    "price": 100.0,
+    "name": "Revathi Equipment India Limited"
+  },
+  {
+    "symbol": "SAFARI",
+    "token": 3336961,
+    "price": 100.0,
+    "name": "Safari Industries (India) Limited"
+  },
+  {
+    "symbol": "SAGCEM",
+    "token": 3601409,
+    "price": 100.0,
+    "name": "Sagar Cements Limited"
+  },
+  {
+    "symbol": "SAHYADRI",
+    "token": 3814401,
+    "price": 100.0,
+    "name": "Sahyadri Industries Limited"
+  },
+  {
+    "symbol": "SAILIFE",
+    "token": 7126785,
+    "price": 100.0,
+    "name": "Sai Life Sciences Limited"
+  },
+  {
+    "symbol": "SAKSOFT",
+    "token": 3019265,
+    "price": 100.0,
+    "name": "Saksoft Limited"
+  },
+  {
+    "symbol": "SALONA",
+    "token": 4441857,
+    "price": 100.0,
+    "name": "Salona Cotspin Limited"
+  },
+  {
+    "symbol": "SALZERELEC",
+    "token": 2918145,
+    "price": 100.0,
+    "name": "Salzer Electronics Limited"
+  },
+  {
+    "symbol": "SAMHI",
+    "token": 4765185,
+    "price": 100.0,
+    "name": "Samhi Hotels Limited"
+  },
+  {
+    "symbol": "SANATHAN",
+    "token": 7374081,
+    "price": 100.0,
+    "name": "Sanathan Textiles Limited"
+  },
+  {
+    "symbol": "SANDUMA",
+    "token": 4699905,
+    "price": 100.0,
+    "name": "Sandur Manganese & Iron Ores Limited"
+  },
+  {
+    "symbol": "SANGAMIND",
+    "token": 1071105,
+    "price": 100.0,
+    "name": "Sangam (India) Limited"
+  },
+  {
+    "symbol": "SANGHVIMOV",
+    "token": 3598849,
+    "price": 100.0,
+    "name": "Sanghvi Movers Limited"
+  },
+  {
+    "symbol": "SANSERA",
+    "token": 1472257,
+    "price": 100.0,
+    "name": "Sansera Engineering Limited"
+  },
+  {
+    "symbol": "SAPPHIRE",
+    "token": 1719809,
+    "price": 100.0,
+    "name": "Sapphire Foods India Limited"
+  },
+  {
+    "symbol": "SARDAEN",
+    "token": 4546049,
+    "price": 100.0,
+    "name": "Sarda Energy & Minerals Limited"
+  },
+  {
+    "symbol": "SAREGAMA",
+    "token": 1252353,
+    "price": 100.0,
+    "name": "Saregama India Limited"
+  },
+  {
+    "symbol": "SASKEN",
+    "token": 3067649,
+    "price": 100.0,
+    "name": "Sasken Technologies Limited"
+  },
+  {
+    "symbol": "SASTASUNDR",
+    "token": 5136129,
+    "price": 100.0,
+    "name": "Sastasundar Ventures Limited"
+  },
+  {
+    "symbol": "SBCL",
+    "token": 1191937,
+    "price": 100.0,
+    "name": "Shivalik Bimetal Controls Limited"
+  },
+  {
+    "symbol": "SBICARD",
+    "token": 4600577,
+    "price": 100.0,
+    "name": "SBI Cards and Payment Services Limited"
+  },
+  {
+    "symbol": "SBILIFE",
+    "token": 5582849,
+    "price": 100.0,
+    "name": "SBI Life Insurance Company Limited"
+  },
+  {
+    "symbol": "SBIN",
+    "token": 779521,
+    "price": 100.0,
+    "name": "State Bank of India"
+  },
+  {
+    "symbol": "SCHAND",
+    "token": 5298689,
+    "price": 100.0,
+    "name": "S Chand And Company Limited"
+  },
+  {
+    "symbol": "SCPL",
+    "token": 3090433,
+    "price": 100.0,
+    "name": "Sheetal Cool Products Limited"
+  },
+  {
+    "symbol": "SELAN",
+    "token": 3481089,
+    "price": 100.0,
+    "name": "Selan Exploration Technology Limited"
+  },
+  {
+    "symbol": "SENCO",
+    "token": 4421377,
+    "price": 100.0,
+    "name": "Senco Gold Limited"
+  },
+  {
+    "symbol": "SENORES",
+    "token": 7395329,
+    "price": 100.0,
+    "name": "Senores Pharmaceuticals Limited"
+  },
+  {
+    "symbol": "SEQUENT",
+    "token": 3659777,
+    "price": 100.0,
+    "name": "Sequent Scientific Limited"
+  },
+  {
+    "symbol": "SFL",
+    "token": 4911105,
+    "price": 100.0,
+    "name": "Sheela Foam Limited"
+  },
+  {
+    "symbol": "SGIL",
+    "token": 1309185,
+    "price": 100.0,
+    "name": "Synergy Green Industries Limited"
+  },
+  {
+    "symbol": "SHAILY",
+    "token": 2234113,
+    "price": 100.0,
+    "name": "Shaily Engineering Plastics Limited"
+  },
+  {
+    "symbol": "SHAKTIPUMP",
+    "token": 6546945,
+    "price": 100.0,
+    "name": "Shakti Pumps (India) Limited"
+  },
+  {
+    "symbol": "SHANKARA",
+    "token": 5202177,
+    "price": 100.0,
+    "name": "Shankara Building Products Limited"
+  },
+  {
+    "symbol": "SHARDACROP",
+    "token": 1277953,
+    "price": 100.0,
+    "name": "Sharda Cropchem Limited"
+  },
+  {
+    "symbol": "SHARDAMOTR",
+    "token": 2695681,
+    "price": 100.0,
+    "name": "Sharda Motor Industries Limited"
+  },
+  {
+    "symbol": "SHIVALIK",
+    "token": 1796097,
+    "price": 100.0,
+    "name": "Shivalik Rasayan Limited"
+  },
+  {
+    "symbol": "SHK",
+    "token": 2870273,
+    "price": 100.0,
+    "name": "S H Kelkar and Company Limited"
+  },
+  {
+    "symbol": "SHOPERSTOP",
+    "token": 3024129,
+    "price": 100.0,
+    "name": "Shoppers Stop Limited"
+  },
+  {
+    "symbol": "SHREEPUSHK",
+    "token": 2710529,
+    "price": 100.0,
+    "name": "Shree Pushkar Chemicals & Fertilisers Limited"
+  },
+  {
+    "symbol": "SHRIPISTON",
+    "token": 4399617,
+    "price": 100.0,
+    "name": "Shriram Pistons & Rings Limited"
+  },
+  {
+    "symbol": "SHRIRAMFIN",
+    "token": 1102337,
+    "price": 100.0,
+    "name": "Shriram Finance Limited"
+  },
+  {
+    "symbol": "SHYAMMETL",
+    "token": 1201409,
+    "price": 100.0,
+    "name": "Shyam Metalics and Energy Limited"
+  },
+  {
+    "symbol": "SIGMA",
+    "token": 4264449,
+    "price": 100.0,
+    "name": "Sigma Solve Limited"
+  },
+  {
+    "symbol": "SIGNATURE",
+    "token": 4798209,
+    "price": 100.0,
+    "name": "Signatureglobal (India) Limited"
+  },
+  {
+    "symbol": "SIGNPOST",
+    "token": 5799937,
+    "price": 100.0,
+    "name": "Signpost India Limited"
+  },
+  {
+    "symbol": "SILINV",
+    "token": 1050881,
+    "price": 100.0,
+    "name": "SIL Investments Limited"
+  },
+  {
+    "symbol": "SILVERTUC",
+    "token": 2412033,
+    "price": 100.0,
+    "name": "Silver Touch Technologies Limited"
+  },
+  {
+    "symbol": "SIRCA",
+    "token": 2828801,
+    "price": 100.0,
+    "name": "Sirca Paints India Limited"
+  },
+  {
+    "symbol": "SIS",
+    "token": 5504257,
+    "price": 100.0,
+    "name": "SIS LIMITED"
+  },
+  {
+    "symbol": "SIYSIL",
+    "token": 3608577,
+    "price": 100.0,
+    "name": "Siyaram Silk Mills Limited"
+  },
+  {
+    "symbol": "SJS",
+    "token": 1700609,
+    "price": 100.0,
+    "name": "S.J.S. Enterprises Limited"
+  },
+  {
+    "symbol": "SKIPPER",
+    "token": 2413569,
+    "price": 100.0,
+    "name": "Skipper Limited"
+  },
+  {
+    "symbol": "SKYGOLD",
+    "token": 3489537,
+    "price": 100.0,
+    "name": "SKY GOLD AND DIAMONDS LIMITED"
+  },
+  {
+    "symbol": "SMSLIFE",
+    "token": 5517057,
+    "price": 100.0,
+    "name": "SMS Lifesciences India Limited"
+  },
+  {
+    "symbol": "SMSPHARMA",
+    "token": 3668225,
+    "price": 100.0,
+    "name": "SMS Pharmaceuticals Limited"
+  },
+  {
+    "symbol": "SOBHA",
+    "token": 3539457,
+    "price": 100.0,
+    "name": "Sobha Limited"
+  },
+  {
+    "symbol": "SOFTTECH",
+    "token": 2116097,
+    "price": 100.0,
+    "name": "Softtech Engineers Limited"
+  },
+  {
+    "symbol": "SONACOMS",
+    "token": 1199105,
+    "price": 100.0,
+    "name": "Sona BLW Precision Forgings Limited"
+  },
+  {
+    "symbol": "SONATSOFTW",
+    "token": 1688577,
+    "price": 100.0,
+    "name": "Sonata Software Limited"
+  },
+  {
+    "symbol": "SPAL",
+    "token": 4672513,
+    "price": 100.0,
+    "name": "S. P. Apparels Limited"
+  },
+  {
+    "symbol": "SPANDANA",
+    "token": 2927361,
+    "price": 100.0,
+    "name": "Spandana Sphoorty Financial Limited"
+  },
+  {
+    "symbol": "SPECTRUM",
+    "token": 7796481,
+    "price": 100.0,
+    "name": "Spectrum Electrical Industries Limited"
+  },
+  {
+    "symbol": "SPLPETRO",
+    "token": 2461953,
+    "price": 100.0,
+    "name": "Supreme Petrochem Limited"
+  },
+  {
+    "symbol": "SREEL",
+    "token": 8150273,
+    "price": 100.0,
+    "name": "Sreeleathers Limited"
+  },
+  {
+    "symbol": "SRGHFL",
+    "token": 4638465,
+    "price": 100.0,
+    "name": "SRG Housing Finance Limited"
+  },
+  {
+    "symbol": "SRHHYPOLTD",
+    "token": 3732993,
+    "price": 100.0,
+    "name": "Sree Rayalaseema Hi-Strength Hypo Limited"
+  },
+  {
+    "symbol": "SRM",
+    "token": 5990913,
+    "price": 100.0,
+    "name": "SRM Contractors Limited"
+  },
+  {
+    "symbol": "SSWL",
+    "token": 3028225,
+    "price": 100.0,
+    "name": "Steel Strips Wheels Limited"
+  },
+  {
+    "symbol": "STANLEY",
+    "token": 6201857,
+    "price": 100.0,
+    "name": "Stanley Lifestyles Limited"
+  },
+  {
+    "symbol": "STAR",
+    "token": 1887745,
+    "price": 100.0,
+    "name": "Strides Pharma Science Limited"
+  },
+  {
+    "symbol": "STARCEMENT",
+    "token": 5399297,
+    "price": 100.0,
+    "name": "Star Cement Limited"
+  },
+  {
+    "symbol": "STARHEALTH",
+    "token": 1813249,
+    "price": 100.0,
+    "name": "Star Health and Allied Insurance Company Limited"
+  },
+  {
+    "symbol": "STARTECK",
+    "token": 2382081,
+    "price": 100.0,
+    "name": "Starteck Finance Limited"
+  },
+  {
+    "symbol": "STEELCAS",
+    "token": 1741569,
+    "price": 100.0,
+    "name": "Steelcast Limited"
+  },
+  {
+    "symbol": "STEL",
+    "token": 5499905,
+    "price": 100.0,
+    "name": "Stel Holdings Limited"
+  },
+  {
+    "symbol": "STERTOOLS",
+    "token": 1100545,
+    "price": 100.0,
+    "name": "Sterling Tools Limited"
+  },
+  {
+    "symbol": "STYLAMIND",
+    "token": 1327617,
+    "price": 100.0,
+    "name": "Stylam Industries Limited"
+  },
+  {
+    "symbol": "STYLEBAAZA",
+    "token": 6429185,
+    "price": 100.0,
+    "name": "Baazar Style Retail Limited"
+  },
+  {
+    "symbol": "SUKHJITS",
+    "token": 3021825,
+    "price": 100.0,
+    "name": "Sukhjit Starch & Chemicals Limited"
+  },
+  {
+    "symbol": "SULA",
+    "token": 3383809,
+    "price": 100.0,
+    "name": "Sula Vineyards Limited"
+  },
+  {
+    "symbol": "SUMICHEM",
+    "token": 4378881,
+    "price": 100.0,
+    "name": "Sumitomo Chemical India Limited"
+  },
+  {
+    "symbol": "SUMMITSEC",
+    "token": 5446401,
+    "price": 100.0,
+    "name": "Summit Securities Limited"
+  },
+  {
+    "symbol": "SUNCLAY",
+    "token": 5364737,
+    "price": 100.0,
+    "name": "Sundaram Clayton Limited"
+  },
+  {
+    "symbol": "SUNDRMBRAK",
+    "token": 1069825,
+    "price": 100.0,
+    "name": "Sundaram Brake Linings Limited"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "token": 857857,
+    "price": 100.0,
+    "name": "Sun Pharmaceutical Industries Limited"
+  },
+  {
+    "symbol": "SUNTECK",
+    "token": 4516097,
+    "price": 100.0,
+    "name": "Sunteck Realty Limited"
+  },
+  {
+    "symbol": "SUNTV",
+    "token": 3431425,
+    "price": 100.0,
+    "name": "Sun TV Network Limited"
+  },
+  {
+    "symbol": "SUPRAJIT",
+    "token": 2992385,
+    "price": 100.0,
+    "name": "Suprajit Engineering Limited"
+  },
+  {
+    "symbol": "SUPRIYA",
+    "token": 1891841,
+    "price": 100.0,
+    "name": "Supriya Lifescience Limited"
+  },
+  {
+    "symbol": "SURAJEST",
+    "token": 5330433,
+    "price": 100.0,
+    "name": "Suraj Estate Developers Limited"
+  },
+  {
+    "symbol": "SURAJLTD",
+    "token": 6391297,
+    "price": 100.0,
+    "name": "Suraj Limited"
+  },
+  {
+    "symbol": "SURAKSHA",
+    "token": 6997505,
+    "price": 100.0,
+    "name": "Suraksha Diagnostic Limited"
+  },
+  {
+    "symbol": "SURANAT&P",
+    "token": 2739201,
+    "price": 100.0,
+    "name": "Surana Telecom and Power Limited"
+  },
+  {
+    "symbol": "SUYOG",
+    "token": 6361857,
+    "price": 100.0,
+    "name": "Suyog Telematics Limited"
+  },
+  {
+    "symbol": "SWANENERGY",
+    "token": 6936321,
+    "price": 100.0,
+    "name": "Swan Energy Limited"
+  },
+  {
+    "symbol": "SWELECTES",
+    "token": 3048705,
+    "price": 100.0,
+    "name": "Swelect Energy Systems Limited"
+  },
+  {
+    "symbol": "SWIGGY",
+    "token": 6928897,
+    "price": 100.0,
+    "name": "Swiggy Limited"
+  },
+  {
+    "symbol": "SWSOLAR",
+    "token": 3197185,
+    "price": 100.0,
+    "name": "Sterling and Wilson Renewable Energy Limited"
+  },
+  {
+    "symbol": "SYMPHONY",
+    "token": 6192641,
+    "price": 100.0,
+    "name": "Symphony Limited"
+  },
+  {
+    "symbol": "SYNGENE",
+    "token": 2622209,
+    "price": 100.0,
+    "name": "Syngene International Limited"
+  },
+  {
+    "symbol": "SYRMA",
+    "token": 2763009,
+    "price": 100.0,
+    "name": "Syrma SGS Technology Limited"
+  },
+  {
+    "symbol": "TAJGVK",
+    "token": 2394625,
+    "price": 100.0,
+    "name": "Taj GVK Hotels & Resorts Limited"
+  },
+  {
+    "symbol": "TALBROAUTO",
+    "token": 3493889,
+    "price": 100.0,
+    "name": "Talbros Automotive Components Limited"
+  },
+  {
+    "symbol": "TANLA",
+    "token": 3577857,
+    "price": 100.0,
+    "name": "Tanla Platforms Limited"
+  },
+  {
+    "symbol": "TARIL",
+    "token": 3884545,
+    "price": 100.0,
+    "name": "Transformers And Rectifiers (India) Limited"
+  },
+  {
+    "symbol": "TARSONS",
+    "token": 1777409,
+    "price": 100.0,
+    "name": "Tarsons Products Limited"
+  },
+  {
+    "symbol": "TATACONSUM",
+    "token": 878593,
+    "price": 100.0,
+    "name": "TATA CONSUMER PRODUCTS LIMITED"
+  },
+  {
+    "symbol": "TATAMOTORS",
+    "token": 884737,
+    "price": 100.0,
+    "name": "Tata Motors Limited"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "token": 895745,
+    "price": 100.0,
+    "name": "Tata Steel Limited"
+  },
+  {
+    "symbol": "TATATECH",
+    "token": 5195009,
+    "price": 100.0,
+    "name": "Tata Technologies Limited"
+  },
+  {
+    "symbol": "TATVA",
+    "token": 1321473,
+    "price": 100.0,
+    "name": "Tatva Chintan Pharma Chem Limited"
+  },
+  {
+    "symbol": "TBOTEK",
+    "token": 6077441,
+    "price": 100.0,
+    "name": "TBO Tek Limited"
+  },
+  {
+    "symbol": "TBZ",
+    "token": 6921473,
+    "price": 100.0,
+    "name": "Tribhovandas Bhimji Zaveri Limited"
+  },
+  {
+    "symbol": "TCI",
+    "token": 2708481,
+    "price": 100.0,
+    "name": "Transport Corporation of India Limited"
+  },
+  {
+    "symbol": "TCIEXP",
+    "token": 4921089,
+    "price": 100.0,
+    "name": "TCI Express Limited"
+  },
+  {
+    "symbol": "TCS",
+    "token": 2953217,
+    "price": 100.0,
+    "name": "Tata Consultancy Services Limited"
+  },
+  {
+    "symbol": "TDPOWERSYS",
+    "token": 6445569,
+    "price": 100.0,
+    "name": "TD Power Systems Limited"
+  },
+  {
+    "symbol": "TEAMLEASE",
+    "token": 3255297,
+    "price": 100.0,
+    "name": "Teamlease Services Limited"
+  },
+  {
+    "symbol": "TECHNOE",
+    "token": 1649921,
+    "price": 100.0,
+    "name": "Techno Electric & Engineering Company Limited"
+  },
+  {
+    "symbol": "TEGA",
+    "token": 1818881,
+    "price": 100.0,
+    "name": "Tega Industries Limited"
+  },
+  {
+    "symbol": "TEJASNET",
+    "token": 5409537,
+    "price": 100.0,
+    "name": "Tejas Networks Limited"
+  },
+  {
+    "symbol": "THANGAMAYL",
+    "token": 4638209,
+    "price": 100.0,
+    "name": "Thangamayil Jewellery Limited"
+  },
+  {
+    "symbol": "THEJO",
+    "token": 4935425,
+    "price": 100.0,
+    "name": "Thejo Engineering Limited"
+  },
+  {
+    "symbol": "THYROCARE",
+    "token": 4360193,
+    "price": 100.0,
+    "name": "Thyrocare Technologies Limited"
+  },
+  {
+    "symbol": "TI",
+    "token": 4914177,
+    "price": 100.0,
+    "name": "Tilaknagar Industries Limited"
+  },
+  {
+    "symbol": "TIIL",
+    "token": 3641089,
+    "price": 100.0,
+    "name": "Technocraft Industries (India) Limited"
+  },
+  {
+    "symbol": "TIMETECHNO",
+    "token": 3764993,
+    "price": 100.0,
+    "name": "Time Technoplast Limited"
+  },
+  {
+    "symbol": "TIMKEN",
+    "token": 3634689,
+    "price": 100.0,
+    "name": "Timken India Limited"
+  },
+  {
+    "symbol": "TIPSFILMS",
+    "token": 2911745,
+    "price": 100.0,
+    "name": "Tips Films Limited"
+  },
+  {
+    "symbol": "TIPSMUSIC",
+    "token": 2333953,
+    "price": 100.0,
+    "name": "Tips Music Limited"
+  },
+  {
+    "symbol": "TITAGARH",
+    "token": 3945985,
+    "price": 100.0,
+    "name": "TITAGARH RAIL SYSTEMS LIMITED"
+  },
+  {
+    "symbol": "TMB",
+    "token": 2801921,
+    "price": 100.0,
+    "name": "Tamilnad Mercantile Bank Limited"
+  },
+  {
+    "symbol": "TNPL",
+    "token": 1018881,
+    "price": 100.0,
+    "name": "Tamil Nadu Newsprint & Papers Limited"
+  },
+  {
+    "symbol": "TOLINS",
+    "token": 6467073,
+    "price": 100.0,
+    "name": "Tolins Tyres Limited"
+  },
+  {
+    "symbol": "TORNTPOWER",
+    "token": 3529217,
+    "price": 100.0,
+    "name": "Torrent Power Limited"
+  },
+  {
+    "symbol": "TRANSRAILL",
+    "token": 7350785,
+    "price": 100.0,
+    "name": "Transrail Lighting Limited"
+  },
+  {
+    "symbol": "TREJHARA",
+    "token": 1924609,
+    "price": 100.0,
+    "name": "TREJHARA SOLUTIONS LIMITED"
+  },
+  {
+    "symbol": "TRF",
+    "token": 4604673,
+    "price": 100.0,
+    "name": "TRF Limited"
+  },
+  {
+    "symbol": "TRITURBINE",
+    "token": 6549505,
+    "price": 100.0,
+    "name": "Triveni Turbine Limited"
+  },
+  {
+    "symbol": "TRIVENI",
+    "token": 3348737,
+    "price": 100.0,
+    "name": "Triveni Engineering & Industries Limited"
+  },
+  {
+    "symbol": "TTKHLTCARE",
+    "token": 2910465,
+    "price": 100.0,
+    "name": "TTK Healthcare Limited"
+  },
+  {
+    "symbol": "TVSSRICHAK",
+    "token": 3646721,
+    "price": 100.0,
+    "name": "TVS Srichakra Limited"
+  },
+  {
+    "symbol": "UBL",
+    "token": 4278529,
+    "price": 100.0,
+    "name": "United Breweries Limited"
+  },
+  {
+    "symbol": "UDS",
+    "token": 4892929,
+    "price": 100.0,
+    "name": "Updater Services Limited"
+  },
+  {
+    "symbol": "UGROCAP",
+    "token": 1360129,
+    "price": 100.0,
+    "name": "Ugro Capital Limited"
+  },
+  {
+    "symbol": "UNIENTER",
+    "token": 2891009,
+    "price": 100.0,
+    "name": "Uniphos Enterprises Limited"
+  },
+  {
+    "symbol": "UNIPARTS",
+    "token": 3342593,
+    "price": 100.0,
+    "name": "Uniparts India Limited"
+  },
+  {
+    "symbol": "UNITDSPR",
+    "token": 2674433,
+    "price": 100.0,
+    "name": "United Spirits Limited"
+  },
+  {
+    "symbol": "UNITEDTEA",
+    "token": 4607745,
+    "price": 100.0,
+    "name": "The United Nilgiri Tea Estates Company Limited"
+  },
+  {
+    "symbol": "UNIVASTU",
+    "token": 4858113,
+    "price": 100.0,
+    "name": "Univastu India Limited"
+  },
+  {
+    "symbol": "UNOMINDA",
+    "token": 3623425,
+    "price": 100.0,
+    "name": "UNO Minda Limited"
+  },
+  {
+    "symbol": "UPL",
+    "token": 2889473,
+    "price": 100.0,
+    "name": "UPL Limited"
+  },
+  {
+    "symbol": "URAVIDEF",
+    "token": 4370177,
+    "price": 100.0,
+    "name": "Uravi Defence and Technology Limited"
+  },
+  {
+    "symbol": "USHAMART",
+    "token": 2263041,
+    "price": 100.0,
+    "name": "Usha Martin Limited"
+  },
+  {
+    "symbol": "UTTAMSUGAR",
+    "token": 3424257,
+    "price": 100.0,
+    "name": "Uttam Sugar Mills Limited"
+  },
+  {
+    "symbol": "V2RETAIL",
+    "token": 3780097,
+    "price": 100.0,
+    "name": "V2 Retail Limited"
+  },
+  {
+    "symbol": "VAIBHAVGBL",
+    "token": 2909185,
+    "price": 100.0,
+    "name": "Vaibhav Global Limited"
+  },
+  {
+    "symbol": "VBL",
+    "token": 4843777,
+    "price": 100.0,
+    "name": "Varun Beverages Limited"
+  },
+  {
+    "symbol": "VEEDOL",
+    "token": 3588865,
+    "price": 100.0,
+    "name": "Veedol Corporation Limited"
+  },
+  {
+    "symbol": "VENTIVE",
+    "token": 7384833,
+    "price": 100.0,
+    "name": "Ventive Hospitality Limited"
+  },
+  {
+    "symbol": "VENUSPIPES",
+    "token": 2455553,
+    "price": 100.0,
+    "name": "Venus Pipes & Tubes Limited"
+  },
+  {
+    "symbol": "VERANDA",
+    "token": 2275841,
+    "price": 100.0,
+    "name": "Veranda Learning Solutions Limited"
+  },
+  {
+    "symbol": "VGUARD",
+    "token": 3932673,
+    "price": 100.0,
+    "name": "V-Guard Industries Limited"
+  },
+  {
+    "symbol": "VIDHIING",
+    "token": 3465217,
+    "price": 100.0,
+    "name": "Vidhi Specialty Food Ingredients Limited"
+  },
+  {
+    "symbol": "VIJAYA",
+    "token": 1429761,
+    "price": 100.0,
+    "name": "Vijaya Diagnostic Centre Limited"
+  },
+  {
+    "symbol": "VIMTALABS",
+    "token": 3353857,
+    "price": 100.0,
+    "name": "Vimta Labs Limited"
+  },
+  {
+    "symbol": "VINATIORGA",
+    "token": 4445185,
+    "price": 100.0,
+    "name": "Vinati Organics Limited"
+  },
+  {
+    "symbol": "VISHNU",
+    "token": 1768449,
+    "price": 100.0,
+    "name": "Vishnu Chemicals Limited"
+  },
+  {
+    "symbol": "VMART",
+    "token": 7496705,
+    "price": 100.0,
+    "name": "V-Mart Retail Limited"
+  },
+  {
+    "symbol": "VRLLOG",
+    "token": 2226177,
+    "price": 100.0,
+    "name": "VRL Logistics Limited"
+  },
+  {
+    "symbol": "VSSL",
+    "token": 6929153,
+    "price": 100.0,
+    "name": "Vardhman Special Steels Limited"
+  },
+  {
+    "symbol": "VSTL",
+    "token": 5818881,
+    "price": 100.0,
+    "name": "Vibhor Steel Tubes Limited"
+  },
+  {
+    "symbol": "WABAG",
+    "token": 5168129,
+    "price": 100.0,
+    "name": "VA Tech Wabag Limited"
+  },
+  {
+    "symbol": "WANBURY",
+    "token": 3600129,
+    "price": 100.0,
+    "name": "Wanbury Limited"
+  },
+  {
+    "symbol": "WEBELSOLAR",
+    "token": 3738113,
+    "price": 100.0,
+    "name": "Websol Energy System Limited"
+  },
+  {
+    "symbol": "WELCORP",
+    "token": 3026177,
+    "price": 100.0,
+    "name": "Welspun Corp Limited"
+  },
+  {
+    "symbol": "WELENT",
+    "token": 2976257,
+    "price": 100.0,
+    "name": "Welspun Enterprises Limited"
+  },
+  {
+    "symbol": "WESTLIFE",
+    "token": 2964481,
+    "price": 100.0,
+    "name": "WESTLIFE FOODWORLD LIMITED"
+  },
+  {
+    "symbol": "WHIRLPOOL",
+    "token": 4610817,
+    "price": 100.0,
+    "name": "Whirlpool of India Limited"
+  },
+  {
+    "symbol": "WINDLAS",
+    "token": 1373697,
+    "price": 100.0,
+    "name": "Windlas Biotech Limited"
+  },
+  {
+    "symbol": "WINDMACHIN",
+    "token": 6392065,
+    "price": 100.0,
+    "name": "Windsor Machines Limited"
+  },
+  {
+    "symbol": "WIPL",
+    "token": 5243137,
+    "price": 100.0,
+    "name": "The Western India Plywoods Limited"
+  },
+  {
+    "symbol": "WOCKPHARMA",
+    "token": 1921537,
+    "price": 100.0,
+    "name": "Wockhardt Limited"
+  },
+  {
+    "symbol": "XPROINDIA",
+    "token": 2920193,
+    "price": 100.0,
+    "name": "Xpro India Limited"
+  },
+  {
+    "symbol": "YASHO",
+    "token": 4641537,
+    "price": 100.0,
+    "name": "Yasho Industries Limited"
+  },
+  {
+    "symbol": "YATHARTH",
+    "token": 4540929,
+    "price": 100.0,
+    "name": "Yatharth Hospital & Trauma Care Services Limited"
+  },
+  {
+    "symbol": "YATRA",
+    "token": 4802561,
+    "price": 100.0,
+    "name": "Yatra Online Limited"
+  },
+  {
+    "symbol": "YUKEN",
+    "token": 1408257,
+    "price": 100.0,
+    "name": "Yuken India Limited"
+  },
+  {
+    "symbol": "ZAGGLE",
+    "token": 4763649,
+    "price": 100.0,
+    "name": "Zaggle Prepaid Ocean Services Limited"
+  },
+  {
+    "symbol": "ZENITHEXPO",
+    "token": 1069057,
+    "price": 100.0,
+    "name": "Zenith Exports Limited"
+  },
+  {
+    "symbol": "ZENTEC",
+    "token": 1922049,
+    "price": 100.0,
+    "name": "Zen Technologies Limited"
+  },
+  {
+    "symbol": "ZOTA",
+    "token": 2916865,
+    "price": 100.0,
+    "name": "Zota Health Care LImited"
+  },
+  {
+    "symbol": "ZUARI",
+    "token": 7436801,
+    "price": 100.0,
+    "name": "Zuari Agro Chemicals Limited"
+  },
+  {
+    "symbol": "ZYDUSLIFE",
+    "token": 2029825,
+    "price": 100.0,
+    "name": "Zydus Lifesciences Limited"
+  },
+  {
+    "symbol": "ZYDUSWELL",
+    "token": 4514561,
+    "price": 100.0,
+    "name": "Zydus Wellness Limited"
+  }
+]
